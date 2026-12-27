@@ -1,8 +1,8 @@
 {
-  "code": 2,
-  "nom": "1.1",
-  "notes": "Les mises à jour s'installent maintenant depuis l'appli.",
-  "fichier": "Compteur-Tarot.apk",
-  "taille": 124539,
-  "sha256": "2fb242c906f955a9ea4ecdf22457f913ac4464a7d29f14b702b30b832f40fbbe"
+  "code": 3,
+  "nom": "1.2",
+  "notes": "Nouveau nom : Petit au Bout. Page de règles, aide à chaque étape, détail du calcul des scores et nouvelle illustration.",
+  "fichier": "Petit-au-Bout.apk",
+  "taille": 124734,
+  "sha256": "7b4c2c195721ab58e738f797a7a738806ba3d874b81ac1b25935bc86602e0421"
 }
