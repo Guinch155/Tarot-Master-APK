@@ -1,5 +1,12 @@
 # Nouveautés
 
+## V3.0 · 28/12/2026
+
+- **Tu peux jouer au tarot dans l'appli**, contre 2, 3 ou 4 robots : enchères, chien, écart, roi appelé à 5, poignées, chelem et petit au bout.
+- **78 cartes dessinées pour l'appli**, avec une fête de village sur les atouts.
+- **Table animée** : distribution, cartes qui se retournent, plis ramassés, gros plan sur le petit au bout.
+- **Deux boutons dès l'accueil** : « Jouer au tarot » ou « Compter les points ». Le compteur reste indépendant, et le jeu remplit la même feuille de scores.
+
 ## V2.0 · 27/12/2026
 
 - **De vraies cartes de tarot** : le Petit, le 21 et l'Excuse gravés, avec leurs numéros dans les coins. Tu touches les cartes pour indiquer les bouts.

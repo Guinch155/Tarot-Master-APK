@@ -1,8 +1,8 @@
 {
-  "code": 11,
-  "nom": "2.0",
-  "notes": "De vraies cartes de tarot gravées, un décor plus réaliste sur tous les écrans et des mises à jour plus fiables.",
-  "fichier": "Petit-au-Bout-2.0.apk",
-  "taille": 3943204,
-  "sha256": "8de955fbda79a0d024ec8c4b218e6ae93dba13a1e4cda4da6be0afb9ec83861a"
+  "code": 12,
+  "nom": "3.0",
+  "notes": "Vous pouvez maintenant jouer au tarot contre les robots, avec 78 cartes dessinées pour l'appli et une table animée. Le compteur de points reste à part.",
+  "fichier": "Petit-au-Bout-3.0.apk",
+  "taille": 6001744,
+  "sha256": "e6a975cf9be295ba99425c5dae5def64386e3548a428621269459b887f349365"
 }

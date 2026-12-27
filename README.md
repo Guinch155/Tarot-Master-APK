@@ -4,8 +4,8 @@
 
 # Petit au Bout
 
-**Le tarot se joue, l'appli compte.**
-Compteur de points pour le tarot à 3, 4 ou 5 joueurs, sur Android.
+**Joue au tarot, ou compte les points d'une vraie partie.**
+À 3, 4 ou 5 joueurs, sur Android.
 
 [![Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FGuinch155%2FTarot-Master-APK%2Fmain%2Fversion.json&query=%24.nom&label=version&color=c4261d)](CHANGELOG.md)
 [![Licence](https://img.shields.io/badge/licence-gratuit%20%C2%B7%20non%20commercial-2ea44f)](LICENSE.md)
@@ -22,7 +22,7 @@ Compteur de points pour le tarot à 3, 4 ou 5 joueurs, sur Android.
 
 ---
 
-Tu indiques le preneur, le contrat, les bouts et les points. Petit au Bout calcule le score de chacun, garde la feuille de marque et retient qui distribue. Les calculs suivent le **règlement de la Fédération Française de Tarot**. Pas de compte, pas de publicité : tes parties restent sur ton téléphone.
+Deux usages, au choix dès l'accueil. **Jouer au tarot** contre les robots : la feuille de scores se remplit toute seule. **Compter les points** d'une partie avec de vraies cartes : tu indiques le preneur, le contrat, les bouts et les points, l'appli calcule le reste. Les calculs suivent le **règlement de la Fédération Française de Tarot**. Pas de compte, pas de publicité : tes parties restent sur ton téléphone.
 
 ## Sommaire
 
@@ -40,6 +40,11 @@ Tu indiques le preneur, le contrat, les bouts et les points. Petit au Bout calcu
 ## 📸 Aperçu
 
 <table>
+<tr>
+<td width="33%"><img src="docs/images/jeu.webp" alt="La table de jeu"><br><b>Jouer</b> : ta main, le pli et tes adversaires, avec un jeu de 78 cartes dessiné pour l'appli.</td>
+<td width="33%"><img src="docs/images/chien.webp" alt="Le chien"><br><b>Le chien</b> : retourné sur le tapis avant l'écart.</td>
+<td width="33%"><img src="docs/images/petit-au-bout.webp" alt="Le petit au bout"><br><b>Le petit au bout</b> : gros plan et éclats dorés.</td>
+</tr>
 <tr>
 <td width="33%"><img src="docs/images/scores.webp" alt="Feuille de marque"><br><b>Feuille de marque</b> : totaux, classement, donneur et détail de chaque donne.</td>
 <td width="33%"><img src="docs/images/donne.webp" alt="Saisie d'une donne"><br><b>Compter les points</b> : le score de chacun s'affiche avant d'enregistrer.</td>
@@ -64,13 +69,15 @@ Tu indiques le preneur, le contrat, les bouts et les points. Petit au Bout calcu
 
 | | |
 |---|---|
-| 🃏 **Jouer** | Parties à 3, 4 ou 5 joueurs, avec le joueur appelé à 5 |
+| 🃏 **Jouer** | Contre 2, 3 ou 4 robots : enchères, chien, écart, roi appelé, poignées, chelem |
 | 🧮 **Compter** | Contrats, bouts, petit au bout, poignées, chelem, et misères en option |
 | 🔎 **Comprendre** | Détail de chaque score, et aide « ? » à chaque étape |
 | 📖 **Apprendre** | Règles complètes, adaptées au nombre de joueurs |
 | ✏️ **Corriger** | Chaque donne se modifie ou se supprime, et les totaux suivent |
 | 📤 **Partager** | Classement envoyé par message |
 
+- **Robots honnêtes** : ils ne voient que leur main et les cartes déjà jouées.
+- **Donne interrompue** : tu la reprends là où tu l'avais laissée.
 - **Points de l'attaque ou de la défense** : compte le tas le plus petit, l'appli déduit l'autre.
 - **Demi-points** acceptés à 3 et 5 joueurs. Ils reviennent au camp gagnant.
 - **Donneur** suivi automatiquement, même quand tout le monde passe.
@@ -102,6 +109,7 @@ Les calculs sont vérifiés avec les exemples chiffrés du règlement et sur plu
 
 ## ⚠️ Limites à connaître
 
+- Pas encore de partie en ligne à plusieurs téléphones.
 - Pas de version iPhone ni ordinateur.
 - Pas de jeu à 6 joueurs ou plus, ni de joueur « mort ».
 - Les parties ne passent pas d'un téléphone à l'autre dans l'appli.
