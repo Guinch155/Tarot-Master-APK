@@ -1,0 +1,40 @@
+# Nouveautés
+
+## V1.7 · 27/12/2026
+
+- **Nouveau logo** avec les trois bouts en images : le Petit, le 21 et l'Excuse.
+- **Vidéo d'ouverture** : le petit au bout, vu par les yeux du joueur. Un toucher la passe.
+- **Mises à jour sans fermer l'appli** : recherche automatique quand l'appli est à l'écran, et à la demande en bas de l'accueil.
+
+## V1.6 · 27/12/2026
+
+- Accueil plus simple : la licence tient sur une ligne en bas de page.
+
+## V1.5 · 27/12/2026
+
+- Nouvelle illustration d'accueil.
+- Les bouts sont à confirmer, avec un bouton « Aucun » : un oubli ne fausse plus le score.
+- Conversion affichée entre les points de l'attaque et ceux de la défense.
+- Les primes restent visibles au moment d'enregistrer.
+- Règles complétées pour la carte appelée à 5 joueurs.
+
+## V1.4 · 27/12/2026
+
+- Textes plus clairs : « Compter les points » et « Donneur ».
+
+## V1.3 · 27/12/2026
+
+- Premier logo de Petit au Bout.
+
+## V1.2 · 27/12/2026
+
+- L'appli s'appelle maintenant **Petit au Bout**.
+- Page de règles, aide « ? » à chaque étape et détail du calcul de chaque score.
+
+## V1.1 · 27/12/2026
+
+- Mises à jour proposées dans l'appli.
+
+## V1.0 · 27/12/2026
+
+- Première version : comptage des points à 3, 4 ou 5 joueurs.

@@ -1,0 +1,34 @@
+# Publie la version en cours dans l'onglet « Releases », avec l'APK tel quel.
+# À lancer à la main : onglet Actions → « Publier la release » → Run workflow.
+name: Publier la release
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: publier
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Contrôler l'APK
+        run: |
+          echo "$(jq -r .sha256 version.json)  $(jq -r .fichier version.json)" | sha256sum -c -
+      - name: Publier
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=$(jq -r .nom version.json); TAG="v$V"; APK=$(jq -r .fichier version.json)
+          awk -v v="## V$V " 'index($0, v) == 1 { on = 1; next } on && /^## V/ { exit } on' CHANGELOG.md > notes.md
+          printf '\n---\n**Installer** : télécharge `%s` ci-dessous et ouvre-le sur ton téléphone Android. Mise à jour : installe par-dessus, tes parties restent.\n' "$APK" >> notes.md
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release edit "$TAG" --notes-file notes.md
+          else
+            gh release create "$TAG" --title "Petit au Bout V$V" --notes-file notes.md --target "$GITHUB_SHA"
+          fi
+          gh release upload "$TAG" "$APK" --clobber
