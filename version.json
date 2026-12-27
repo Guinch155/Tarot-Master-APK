@@ -1,8 +1,8 @@
 {
-  "code": 10,
-  "nom": "1.9",
-  "notes": "« Mise à jour ? » répond maintenant dans une fenêtre, même quand l'appli est déjà à jour.",
-  "fichier": "Petit-au-Bout.apk",
-  "taille": 2988628,
-  "sha256": "04a32c31831582e9dc6063b5750721d2d7b4c0d9f0841cb615b02d99a271fa65"
+  "code": 11,
+  "nom": "2.0",
+  "notes": "De vraies cartes de tarot gravées, un décor plus réaliste sur tous les écrans et des mises à jour plus fiables.",
+  "fichier": "Petit-au-Bout-2.0.apk",
+  "taille": 3943204,
+  "sha256": "8de955fbda79a0d024ec8c4b218e6ae93dba13a1e4cda4da6be0afb9ec83861a"
 }

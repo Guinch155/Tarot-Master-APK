@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/images/banniere.webp" alt="Les trois bouts du tarot : le 21, le Petit et l'Excuse" width="380">
+<img src="docs/images/banniere.webp" alt="Les trois bouts du tarot : le 21, le Petit et l'Excuse" width="560">
 
 # Petit au Bout
 

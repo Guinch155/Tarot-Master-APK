@@ -1,5 +1,11 @@
 # Nouveautés
 
+## V2.0 · 27/12/2026
+
+- **De vraies cartes de tarot** : le Petit, le 21 et l'Excuse gravés, avec leurs numéros dans les coins. Tu touches les cartes pour indiquer les bouts.
+- **Décor plus réaliste** sur tous les écrans : grain du papier, moulures à feuillages dorés, frise d'Arlequin et ombres.
+- **Mises à jour plus fiables** : elles n'échouent plus quand une version sort pendant le téléchargement, et la cause s'affiche en cas de problème.
+
 ## V1.9 · 27/12/2026
 
 - « Mise à jour ? » ouvre une fenêtre qui répond toujours : appli à jour, nouvelle version disponible ou connexion absente.
