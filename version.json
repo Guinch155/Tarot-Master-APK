@@ -1,8 +1,8 @@
 {
-  "code": 6,
-  "nom": "1.5",
-  "notes": "Nouvelle illustration et saisie plus claire : bouts à confirmer, points convertis entre attaque et défense, primes toujours visibles.",
+  "code": 7,
+  "nom": "1.6",
+  "notes": "Accueil plus simple : la licence tient maintenant sur une ligne en bas de page.",
   "fichier": "Petit-au-Bout.apk",
   "taille": 374652,
-  "sha256": "8b610a5cbe0f5f6caef6ad61efe303c4ca2f6bcf92f7a13d7c8f10e189bab649"
+  "sha256": "20763493684cec40cb678f58b627f5046b7d8a0881085bd549606ad02d2fedee"
 }
