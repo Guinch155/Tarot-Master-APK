@@ -1,5 +1,11 @@
 # Nouveautés
 
+## V1.8 · 27/12/2026
+
+- **Nouveau décor** de carte de tarot ancienne : papier ivoire, moulures et losanges d'Arlequin. Le fond vert disparaît.
+- **Les trois bouts bien reconnaissables** sur l'accueil : le 21, le Petit et l'Excuse.
+- Icône assortie, sur fond de losanges.
+
 ## V1.7 · 27/12/2026
 
 - **Nouveau logo** avec les trois bouts en images : le Petit, le 21 et l'Excuse.

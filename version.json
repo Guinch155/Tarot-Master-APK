@@ -1,8 +1,8 @@
 {
-  "code": 8,
-  "nom": "1.7",
-  "notes": "Nouveau logo avec les trois bouts, vidéo d'ouverture, et recherche des mises à jour sans fermer l'appli.",
+  "code": 9,
+  "nom": "1.8",
+  "notes": "Nouveau décor de carte de tarot ancienne : papier ivoire, moulures et losanges d'Arlequin. Les trois bouts sont bien reconnaissables.",
   "fichier": "Petit-au-Bout.apk",
-  "taille": 2832315,
-  "sha256": "0d769a47067dd12d920f0c562d066dffabcbf3ebf91217ad8d7e83a7b2135bd8"
+  "taille": 2988628,
+  "sha256": "15f5b3568539568d058e80336a910c58c13f52bab9bc9bf4b56319093a48aeff"
 }

@@ -30,9 +30,9 @@ Petit au Bout is distributed under the **PolyForm Noncommercial License 1.0.0**,
 4. **Versions covered.** These terms apply to all versions.
 5. **Your statutory rights** are not reduced by these terms. The French version of these additional terms prevails.
 
-## Police de caractères / Font
+## Polices de caractères / Fonts
 
-La police Barlow, incluse dans l'appli, reste sous sa propre licence, la SIL Open Font License 1.1. The bundled Barlow font remains under its own license, the SIL Open Font License 1.1.
+Les polices Barlow et IM Fell English SC, incluses dans l'appli, restent sous leur propre licence, la SIL Open Font License 1.1. The bundled Barlow and IM Fell English SC fonts remain under their own license, the SIL Open Font License 1.1.
 
 ---
 
