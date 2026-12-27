@@ -1,8 +1,8 @@
 {
-  "code": 4,
-  "nom": "1.3",
-  "notes": "Nouveau nom, Petit au Bout, et nouveau logo. Page de règles, aide à chaque étape et détail du calcul des scores.",
+  "code": 5,
+  "nom": "1.4",
+  "notes": "Nouveau nom, Petit au Bout, et nouveau logo. Page de règles, aide à chaque étape, détail du calcul des scores et textes plus clairs.",
   "fichier": "Petit-au-Bout.apk",
   "taille": 214907,
-  "sha256": "6c11f5cb9475dcfae07298c181eb04887a10634e1d040155d747b5cbe6011444"
+  "sha256": "57afb6dda4288643cf7fb840b85ead3caab580e68581873479bb2046b3bd6694"
 }
