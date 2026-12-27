@@ -1,4 +1,4 @@
-<img src="logo.svg" alt="" width="96">
+<img src="logo.png" alt="" width="96">
 
 # Petit au Bout
 

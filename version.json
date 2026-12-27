@@ -1,8 +1,8 @@
 {
-  "code": 7,
-  "nom": "1.6",
-  "notes": "Accueil plus simple : la licence tient maintenant sur une ligne en bas de page.",
+  "code": 8,
+  "nom": "1.7",
+  "notes": "Nouveau logo avec les trois bouts, vidéo d'ouverture, et recherche des mises à jour sans fermer l'appli.",
   "fichier": "Petit-au-Bout.apk",
-  "taille": 374652,
-  "sha256": "20763493684cec40cb678f58b627f5046b7d8a0881085bd549606ad02d2fedee"
+  "taille": 2832315,
+  "sha256": "0d769a47067dd12d920f0c562d066dffabcbf3ebf91217ad8d7e83a7b2135bd8"
 }
