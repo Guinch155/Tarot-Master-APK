@@ -1,3 +1,5 @@
+<img src="logo.svg" alt="" width="96">
+
 # Petit au Bout
 
 Appli Android de comptage des points au tarot, à 3, 4 ou 5 joueurs, avec les règles du jeu.
