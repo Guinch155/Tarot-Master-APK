@@ -1,5 +1,9 @@
 # Nouveautés
 
+## V1.9 · 27/12/2026
+
+- « Mise à jour ? » ouvre une fenêtre qui répond toujours : appli à jour, nouvelle version disponible ou connexion absente.
+
 ## V1.8 · 27/12/2026
 
 - **Nouveau décor** de carte de tarot ancienne : papier ivoire, moulures et losanges d'Arlequin. Le fond vert disparaît.

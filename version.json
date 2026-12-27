@@ -1,8 +1,8 @@
 {
-  "code": 9,
-  "nom": "1.8",
-  "notes": "Nouveau décor de carte de tarot ancienne : papier ivoire, moulures et losanges d'Arlequin. Les trois bouts sont bien reconnaissables.",
+  "code": 10,
+  "nom": "1.9",
+  "notes": "« Mise à jour ? » répond maintenant dans une fenêtre, même quand l'appli est déjà à jour.",
   "fichier": "Petit-au-Bout.apk",
   "taille": 2988628,
-  "sha256": "15f5b3568539568d058e80336a910c58c13f52bab9bc9bf4b56319093a48aeff"
+  "sha256": "04a32c31831582e9dc6063b5750721d2d7b4c0d9f0841cb615b02d99a271fa65"
 }
