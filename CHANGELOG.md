@@ -1,5 +1,16 @@
 # Nouveautés
 
+## V4.3 · 28/12/2026
+
+- **Pli précédent** : un bouton sur le tapis montre les cartes du dernier pli, qui les a jouées et qui l'a gagné. En famille comme contre les robots.
+- **Qui joue avec qui** : couronne et anneau rouge pour le preneur, anneau rouge pour son partenaire dès qu'il est connu, bleu pour la défense. L'annonce du roi appelé reste plus longtemps.
+- **Plis gagnés** : attaque contre défense, affichés pendant tout le jeu. Votre camp est en doré. À cinq, le compteur ne dévoile jamais le partenaire.
+- **À toute la table** : un bouton envoie une émoticône, un selfie ou une image à tous les joueurs d'un coup.
+- **Messages à la table** : une vraie bulle, collée au portrait de celui qui parle. Votre propre message s'affiche aussi.
+- **Carte appelée** à cinq joueurs : affichée en grand, avec « C'est vous ! » si elle est dans votre main. Contrat, preneur et prénoms plus lisibles.
+- **Paysage** : vos cartes ne sont plus coupées en bas, et la barre de temps ne couvre plus le pli.
+- **Rien ne sort plus de l'écran** quand on tourne le téléphone : les annonces, les cartes et les messages suivent.
+
 ## V4.2 · 28/12/2026
 
 - **Envoyer un selfie** : touchez la tête d'un joueur, puis « Selfie » ou « Image ». Lui seul voit la photo, dix secondes. Elle n'est enregistrée ni sur le serveur, ni dans l'appli.
