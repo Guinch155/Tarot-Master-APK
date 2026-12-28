@@ -1,8 +1,8 @@
 {
-  "code": 25,
-  "nom": "4.5",
-  "notes": "Prénom sur chaque carte en paysage, table plus aérée, cartes un peu plus petites en portrait.",
-  "fichier": "Petit-au-Bout-4.5.apk",
-  "taille": 6654502,
-  "sha256": "a94100e28b3b6a4b7b583c7fd29a40939b44c35ed023a3d0d4a704edf61141c4"
+  "code": 26,
+  "nom": "4.6",
+  "notes": "Gros émoji au milieu, sons discrets, chat amélioré.",
+  "fichier": "Petit-au-Bout-4.6.apk",
+  "taille": 6658658,
+  "sha256": "c32da6be99ac8aba156204ded74a63b3c3360c6aeb4e36204c527045ab3733d5"
 }

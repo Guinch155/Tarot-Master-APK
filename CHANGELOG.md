@@ -1,5 +1,14 @@
 # Nouveautés
 
+## V4.6 · 28/12/2026
+
+- **« À toute la table »** : un seul gros émoji au milieu, avec le nom de l'envoyeur, au lieu d'un émoji sur chaque joueur.
+- **Chat** : un message commencé est gardé si on ferme le chat avant de l'envoyer.
+- **Chat** : la touche « Envoyer » du clavier envoie bien le message.
+- **Sons discrets** : carte posée, distribution, pli ramassé, et un tic par seconde sur les cinq dernières secondes de chaque joueur (plus doux pour les autres). On les coupe avec le bouton « ? » de la table.
+- Version pour le Play Store (`construire-play.sh`) : mise à jour par le Play Store, sans autorisation d'installer des applis.
+- Adaptée à Android 15 et 16 : affichage entre les barres et l'encoche, nouveau geste de retour.
+
 ## V4.5 · 28/12/2026
 
 - **Table plus aérée** : les joueurs sont plus bas, bien séparés de la barre du haut et entre eux. Le pli se pose juste au-dessus de la main. En portrait et en paysage, dans l'appli et dans le navigateur.
