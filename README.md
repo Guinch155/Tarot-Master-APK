@@ -84,7 +84,7 @@ Deux usages, au choix dès l'accueil. **Jouer au tarot** contre les robots : la 
 - **Demi-points** acceptés à 3 et 5 joueurs. Ils reviennent au camp gagnant.
 - **Donneur** suivi automatiquement, même quand tout le monde passe.
 - **Écran allumé** pendant la partie.
-- **Plusieurs parties** gardées et reprises quand tu veux.
+- **Plusieurs parties** gardées et reprises quand tu veux. Un appui long sur l'accueil permet d'en supprimer plusieurs.
 
 <p align="center"><img src="docs/images/accueil.webp" alt="Accueil" width="240"> <img src="docs/images/regles.webp" alt="Règles du tarot" width="240"></p>
 

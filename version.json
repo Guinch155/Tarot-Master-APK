@@ -1,8 +1,8 @@
 {
-  "code": 16,
-  "nom": "3.4",
-  "notes": "La vidéo d'ouverture est refaite avec les nouvelles cartes, sur un tapis bleu nuit.",
-  "fichier": "Petit-au-Bout-3.4.apk",
+  "code": 17,
+  "nom": "3.5",
+  "notes": "Appui long sur une partie de l'accueil pour en cocher plusieurs et les supprimer, ou tout vider.",
+  "fichier": "Petit-au-Bout-3.5.apk",
   "taille": 6382749,
-  "sha256": "c9a804cb2f7424db02fedec1592084fd711c093e172a97a38e8f437c46ef7ff0"
+  "sha256": "29a5a5b5afcce8fb54869346e830bc1cb46f06e9b0e40ab5e5eeeb3446732594"
 }

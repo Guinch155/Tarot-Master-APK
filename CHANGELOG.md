@@ -1,5 +1,9 @@
 # Nouveautés
 
+## V3.5 · 28/12/2026
+
+- **Supprimer plusieurs parties d'un coup** : appui long sur une partie de l'accueil (ou « Sélectionner »), on coche, puis **Supprimer**. « Tout cocher » vide la page.
+
 ## V3.4 · 28/12/2026
 
 - **Vidéo d'ouverture refaite** avec les cartes du jeu : le Petit doré l'emporte sur la dame de cœur, le roi de pique et le valet de trèfle. Le tapis est bleu nuit, comme la table.
