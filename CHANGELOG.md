@@ -1,5 +1,14 @@
 # Nouveautés
 
+## V4.0 · 28/12/2026
+
+- **Jouer en famille, chacun sur son téléphone** : créez une table, envoyez l'invitation par message. Vos proches touchent le lien, écrivent leur prénom et jouent, sans inscription. Sur iPhone, la partie s'ouvre dans le navigateur.
+- **Salle d'attente** : chacun y apparaît dès qu'il ouvre l'invitation, et la personne qui a créé la table lance la partie quand tout le monde est là. Un retardataire prend la place d'un robot à la donne suivante, ou tout de suite si vous redistribuez. Une donne peut aussi être arrêtée, sans compter.
+- La table reste ouverte d'un jour à l'autre. Des robots complètent les places libres et remplacent une personne qui perd la connexion, jusqu'à son retour.
+- **Chat pendant la partie**, avec des phrases toutes prêtes. Chaque message s'affiche aussi à côté de son auteur.
+- **Votre profil** : prénom, photo, image ou l'un des seize avatars tirés des cartes.
+- **Réactions** : touchez la tête d'un joueur pour lui lancer une émoticône, visible de toute la table. Cinq d'affilée au plus.
+
 ## V3.7 · 28/12/2026
 
 - **Compter les points devient guidé** : une question par écran, de gros boutons, puis un récapitulatif où tout se corrige avant d'enregistrer. « Je ne sais pas, expliquez-moi » aide à chaque étape.

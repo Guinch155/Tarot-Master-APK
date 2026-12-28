@@ -22,7 +22,7 @@
 
 ---
 
-Deux usages, au choix dès l'accueil. **Jouer au tarot** contre les robots : la feuille de scores se remplit toute seule. **Compter les points** d'une partie avec de vraies cartes : tu indiques le preneur, le contrat, les bouts et les points, l'appli calcule le reste. Les calculs suivent le **règlement de la Fédération Française de Tarot**. Pas de compte, pas de publicité : tes parties restent sur ton téléphone.
+Deux usages, au choix dès l'accueil. **Jouer au tarot** en famille, chacun sur son téléphone, ou contre les robots : la feuille de scores se remplit toute seule. **Compter les points** d'une partie avec de vraies cartes : tu indiques le preneur, le contrat, les bouts et les points, l'appli calcule le reste. Les calculs suivent le **règlement de la Fédération Française de Tarot**. Pas de compte, pas de publicité. Tes parties comptées restent sur ton téléphone ; une table en famille passe par un serveur, qui garde les prénoms, les images de profil, les scores et le chat de la table.
 
 ## Sommaire
 

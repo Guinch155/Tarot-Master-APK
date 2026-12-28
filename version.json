@@ -1,8 +1,8 @@
 {
-  "code": 19,
-  "nom": "3.7",
-  "notes": "Compter les points est plus simple : une question par écran, le total en bas, et le score ne bouge plus tout seul.",
-  "fichier": "Petit-au-Bout-3.7.apk",
+  "code": 20,
+  "nom": "4.0",
+  "notes": "Jouez en famille, chacun sur son téléphone : invitation par message, salle d'attente, chat, photos et réactions.",
+  "fichier": "Petit-au-Bout-4.0.apk",
   "taille": 6642082,
-  "sha256": "8169e8f91290f4878f9fc7dad54cd31de4f460eefc472e24920338898ac6a491"
+  "sha256": "29b30049f618940f842f0c31e2948ffaa29be955dc6c679f6edde55e4ea707a7"
 }
