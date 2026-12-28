@@ -1,5 +1,14 @@
 # Nouveautés
 
+## V4.5 · 28/12/2026
+
+- **Table plus aérée** : les joueurs sont plus bas, bien séparés de la barre du haut et entre eux. Le pli se pose juste au-dessus de la main. En portrait et en paysage, dans l'appli et dans le navigateur.
+- En portrait, les cartes sont un peu plus petites : les boutons et les étiquettes ne les couvrent plus.
+- **Mise à jour dans le navigateur** (iPhone, ordinateur) : une fenêtre prévient dès qu'une version est prête. En pleine donne, c'est un bouton rouge en haut de la table. Un toucher, et on revient à sa table.
+- **En paysage, le prénom est écrit sur chaque carte du pli** : rouge pour l'attaque, bleu pour la défense, doré pour vous. Les cartes sont espacées.
+- Les annonces se placent toujours à côté de leur joueur, sans se toucher.
+- En paysage, les boutons « Pli précédent » et « À toute la table » ne couvrent plus la main à quatre et à cinq.
+
 ## V4.4 · 28/12/2026
 
 - **Cartes bloquées** : après une mise en veille pendant une nouvelle donne, la main affichée pouvait être celle de la donne d'avant. Corrigé.

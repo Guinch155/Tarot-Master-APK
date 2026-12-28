@@ -1,8 +1,8 @@
 {
-  "code": 24,
-  "nom": "4.4",
-  "notes": "Corrige les cartes bloquées après une mise en veille. Affichage plus aéré dans le navigateur.",
-  "fichier": "Petit-au-Bout-4.4.apk",
-  "taille": 6654370,
-  "sha256": "46c20fd9dae613cba0e0067aeb391407b55d5cde8ef086debbee4334ef4a1cdf"
+  "code": 25,
+  "nom": "4.5",
+  "notes": "Prénom sur chaque carte en paysage, table plus aérée, cartes un peu plus petites en portrait.",
+  "fichier": "Petit-au-Bout-4.5.apk",
+  "taille": 6654502,
+  "sha256": "a94100e28b3b6a4b7b583c7fd29a40939b44c35ed023a3d0d4a704edf61141c4"
 }
