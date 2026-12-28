@@ -1,8 +1,8 @@
 {
-  "code": 23,
-  "nom": "4.3",
-  "notes": "Pli précédent, plis gagnés, attaque et défense bien visibles, réactions à toute la table, bulles de texte et affichage corrigés.",
-  "fichier": "Petit-au-Bout-4.3.apk",
+  "code": 24,
+  "nom": "4.4",
+  "notes": "Corrige les cartes bloquées après une mise en veille. Affichage plus aéré dans le navigateur.",
+  "fichier": "Petit-au-Bout-4.4.apk",
   "taille": 6654370,
-  "sha256": "4b544cf99847a31190184df20531c78e51cf50b474e3bb66dbe975ab1a63599d"
+  "sha256": "46c20fd9dae613cba0e0067aeb391407b55d5cde8ef086debbee4334ef4a1cdf"
 }

@@ -1,5 +1,11 @@
 # Nouveautés
 
+## V4.4 · 28/12/2026
+
+- **Cartes bloquées** : après une mise en veille pendant une nouvelle donne, la main affichée pouvait être celle de la donne d'avant. Corrigé.
+- Le compteur de plis attaque et défense est retiré.
+- Dans le navigateur, les joueurs du haut ne touchent plus les boutons.
+
 ## V4.3 · 28/12/2026
 
 - **Pli précédent** : un bouton sur le tapis montre les cartes du dernier pli, qui les a jouées et qui l'a gagné. En famille comme contre les robots.
