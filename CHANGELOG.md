@@ -1,5 +1,10 @@
 # Nouveautés
 
+## V3.2 · 28/12/2026
+
+- **Atouts reconnaissables d'un coup d'œil** : papier doré, bandeaux d'Arlequin sur les bords et numéro dans un cartouche bleu nuit. Le Petit, le 21 et l'Excuse ont un cartouche rouge.
+- Les mêmes cartes servent dans le compteur pour indiquer les bouts.
+
 ## V3.1 · 28/12/2026
 
 - **Table en paysage** : tout l'écran, la main sur une seule rangée et les cartes du pli côte à côte.
