@@ -1,5 +1,9 @@
 # Nouveautés
 
+## V3.6 · 28/12/2026
+
+- Une nouvelle version est détectée environ une minute après sa sortie, contre cinq avant.
+
 ## V3.5 · 28/12/2026
 
 - **Supprimer plusieurs parties d'un coup** : appui long sur une partie de l'accueil (ou « Sélectionner »), on coche, puis **Supprimer**. « Tout cocher » vide la page.

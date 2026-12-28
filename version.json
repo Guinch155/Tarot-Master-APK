@@ -1,8 +1,8 @@
 {
-  "code": 17,
-  "nom": "3.5",
-  "notes": "Appui long sur une partie de l'accueil pour en cocher plusieurs et les supprimer, ou tout vider.",
-  "fichier": "Petit-au-Bout-3.5.apk",
+  "code": 18,
+  "nom": "3.6",
+  "notes": "Appui long sur une partie pour en supprimer plusieurs, et les nouvelles versions sont détectées plus vite.",
+  "fichier": "Petit-au-Bout-3.6.apk",
   "taille": 6382749,
-  "sha256": "29a5a5b5afcce8fb54869346e830bc1cb46f06e9b0e40ab5e5eeeb3446732594"
+  "sha256": "192bcfdf6a6b1e716ae07e20b2d7a5dec35332e1ed990748ef46b1837c38a77e"
 }
