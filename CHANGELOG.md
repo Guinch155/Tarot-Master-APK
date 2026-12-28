@@ -1,5 +1,12 @@
 # Nouveautés
 
+## V4.1 · 28/12/2026
+
+- **Temps pour jouer** dans les tables en famille : 20 secondes, 30 secondes, 1 minute ou sans limite. Un anneau se vide autour du portrait de celui qui doit jouer, et une grande barre s'affiche chez lui. Temps écoulé, un robot joue la carte.
+- **Règles à la table** : le bouton « ? » les ouvre par-dessus le jeu, la partie continue.
+- **Paysage sur iPhone** : la table se redessine correctement quand on tourne le téléphone. Un bouton la couche aussi à la main, si la rotation de l'iPhone est verrouillée.
+- « Je reprends la main » quand un robot joue à votre place.
+
 ## V4.0 · 28/12/2026
 
 - **Jouer en famille, chacun sur son téléphone** : créez une table, envoyez l'invitation par message. Vos proches touchent le lien, écrivent leur prénom et jouent, sans inscription. Sur iPhone, la partie s'ouvre dans le navigateur.

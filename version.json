@@ -1,8 +1,8 @@
 {
-  "code": 20,
-  "nom": "4.0",
-  "notes": "Jouez en famille, chacun sur son téléphone : invitation par message, salle d'attente, chat, photos et réactions.",
-  "fichier": "Petit-au-Bout-4.0.apk",
-  "taille": 6642082,
-  "sha256": "29b30049f618940f842f0c31e2948ffaa29be955dc6c679f6edde55e4ea707a7"
+  "code": 21,
+  "nom": "4.1",
+  "notes": "Temps limité pour jouer avec compte à rebours, règles accessibles à la table, paysage corrigé sur iPhone.",
+  "fichier": "Petit-au-Bout-4.1.apk",
+  "taille": 6646178,
+  "sha256": "5a3dbeb90146376857ad7a95c26489364f8cf73dd35528244ffeea91904f2ea8"
 }
