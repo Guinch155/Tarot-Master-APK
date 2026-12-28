@@ -46,8 +46,8 @@ Deux usages, au choix dès l'accueil. **Jouer au tarot** contre les robots : la 
 <td width="33%"><img src="docs/images/petit-au-bout.webp" alt="Le petit au bout"><br><b>Le petit au bout</b> : gros plan et éclats dorés.</td>
 </tr>
 <tr>
-<td width="33%"><img src="docs/images/scores.webp" alt="Feuille de marque"><br><b>Feuille de marque</b> : totaux, classement, donneur et détail de chaque donne.</td>
-<td width="33%"><img src="docs/images/donne.webp" alt="Saisie d'une donne"><br><b>Compter les points</b> : le score de chacun s'affiche avant d'enregistrer.</td>
+<td width="33%"><img src="docs/images/scores.webp" alt="Feuille de marque"><br><b>Feuille de marque</b> : le détail de chaque donne, et le total en grand en bas.</td>
+<td width="33%"><img src="docs/images/donne.webp" alt="Saisie d'une donne"><br><b>Compter les points</b> : une question par écran, puis un récapitulatif avant d'enregistrer.</td>
 <td width="33%"><img src="docs/images/calcul.webp" alt="Détail du calcul"><br><b>Voir le calcul</b> : chaque score expliqué ligne par ligne.</td>
 </tr>
 </table>
@@ -74,7 +74,7 @@ Deux usages, au choix dès l'accueil. **Jouer au tarot** contre les robots : la 
 | 🃏 **Jouer** | Contre 2, 3 ou 4 robots : enchères, chien, écart, roi appelé, poignées, chelem |
 | 🧮 **Compter** | Contrats, bouts, petit au bout, poignées, chelem, et misères en option |
 | 🔎 **Comprendre** | Détail de chaque score, et aide « ? » à chaque étape |
-| 📖 **Apprendre** | Règles complètes, adaptées au nombre de joueurs |
+| 📖 **Apprendre** | Règles complètes, adaptées au nombre de joueurs, accessibles pendant le comptage |
 | ✏️ **Corriger** | Chaque donne se modifie ou se supprime, et les totaux suivent |
 | 📤 **Partager** | Classement envoyé par message |
 

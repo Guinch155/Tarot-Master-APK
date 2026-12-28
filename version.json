@@ -1,8 +1,8 @@
 {
-  "code": 18,
-  "nom": "3.6",
-  "notes": "Appui long sur une partie pour en supprimer plusieurs, et les nouvelles versions sont détectées plus vite.",
-  "fichier": "Petit-au-Bout-3.6.apk",
-  "taille": 6382749,
-  "sha256": "192bcfdf6a6b1e716ae07e20b2d7a5dec35332e1ed990748ef46b1837c38a77e"
+  "code": 19,
+  "nom": "3.7",
+  "notes": "Compter les points est plus simple : une question par écran, le total en bas, et le score ne bouge plus tout seul.",
+  "fichier": "Petit-au-Bout-3.7.apk",
+  "taille": 6642082,
+  "sha256": "8169e8f91290f4878f9fc7dad54cd31de4f460eefc472e24920338898ac6a491"
 }

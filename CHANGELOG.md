@@ -1,5 +1,16 @@
 # Nouveautés
 
+## V3.7 · 28/12/2026
+
+- **Compter les points devient guidé** : une question par écran, de gros boutons, puis un récapitulatif où tout se corrige avant d'enregistrer. « Je ne sais pas, expliquez-moi » aide à chaque étape.
+- **Rien d'oublié** : on n'enregistre pas tant qu'il manque une réponse, primes comprises.
+- **Le score ne bouge plus tout seul** : la réglette, qu'on touchait en faisant défiler l'écran, est supprimée. On écrit les points et on les valide.
+- **Le total est en bas de la feuille**, en grand, toujours visible. Les donnes se lisent dans l'ordre, la dernière juste au-dessus.
+- **Se placer dans le bon ordre** : au début d'une partie, un plan de table montre qui s'assoit où et dans quel sens tourne le jeu.
+- **Règles** accessibles depuis la feuille de scores et pendant le comptage, sans rien perdre.
+- **Niveau des robots** : facile, normal ou fort.
+- La table indique toujours à qui c'est de jouer.
+
 ## V3.6 · 28/12/2026
 
 - Une nouvelle version est détectée environ une minute après sa sortie, contre cinq avant.
