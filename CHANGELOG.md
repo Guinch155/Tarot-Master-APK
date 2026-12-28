@@ -1,5 +1,9 @@
 # Nouveautés
 
+## V3.4 · 28/12/2026
+
+- **Vidéo d'ouverture refaite** avec les cartes du jeu : le Petit doré l'emporte sur la dame de cœur, le roi de pique et le valet de trèfle. Le tapis est bleu nuit, comme la table.
+
 ## V3.3 · 28/12/2026
 
 - L'accueil et le logo montrent les nouvelles cartes dorées.
