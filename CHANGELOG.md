@@ -1,5 +1,10 @@
 # Nouveautés
 
+## V3.3 · 28/12/2026
+
+- L'accueil et le logo montrent les nouvelles cartes dorées.
+- Renommer un joueur : « Joueur 1 » s'efface tout seul quand on tape un vrai nom.
+
 ## V3.2 · 28/12/2026
 
 - **Atouts reconnaissables d'un coup d'œil** : papier doré, bandeaux d'Arlequin sur les bords et numéro dans un cartouche bleu nuit. Le Petit, le 21 et l'Excuse ont un cartouche rouge.

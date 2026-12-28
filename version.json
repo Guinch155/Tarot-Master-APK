@@ -1,8 +1,8 @@
 {
-  "code": 14,
-  "nom": "3.2",
-  "notes": "Les atouts se reconnaissent d'un coup d'œil : papier doré, bords d'Arlequin et numéro dans un cartouche.",
-  "fichier": "Petit-au-Bout-3.2.apk",
-  "taille": 6202525,
-  "sha256": "7c7aa69be7a81cdd4a4486e16ba539fd33820628c4886bc4e2650cf16b9a6223"
+  "code": 15,
+  "nom": "3.3",
+  "notes": "L'accueil et le logo montrent les nouvelles cartes dorées, et renommer un joueur est plus simple.",
+  "fichier": "Petit-au-Bout-3.3.apk",
+  "taille": 6227101,
+  "sha256": "4368dfb41d3119261e18dd5bcc8f2940b0cb929d9fc8057979e3a0cfa6e1b758"
 }
