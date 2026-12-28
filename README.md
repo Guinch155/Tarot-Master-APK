@@ -52,6 +52,8 @@ Deux usages, au choix dès l'accueil. **Jouer au tarot** contre les robots : la 
 </tr>
 </table>
 
+<p align="center"><img src="docs/images/paysage.webp" alt="La table en paysage" width="640"></p>
+
 <sub>Joueurs et scores inventés.</sub>
 
 <a id="installer"></a>

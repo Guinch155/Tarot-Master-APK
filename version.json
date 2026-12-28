@@ -1,8 +1,8 @@
 {
-  "code": 12,
-  "nom": "3.0",
-  "notes": "Vous pouvez maintenant jouer au tarot contre les robots, avec 78 cartes dessinées pour l'appli et une table animée. Le compteur de points reste à part.",
-  "fichier": "Petit-au-Bout-3.0.apk",
-  "taille": 6001744,
-  "sha256": "e6a975cf9be295ba99425c5dae5def64386e3548a428621269459b887f349365"
+  "code": 13,
+  "nom": "3.1",
+  "notes": "La table s'adapte au paysage, en plein écran, et les cartes du pli sont plus grandes.",
+  "fichier": "Petit-au-Bout-3.1.apk",
+  "taille": 6108317,
+  "sha256": "81699e2e6c6b9887b8babe44e14289707cd62fea7064cf5a3efd32684af1884e"
 }

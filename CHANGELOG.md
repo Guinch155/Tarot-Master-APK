@@ -1,5 +1,11 @@
 # Nouveautés
 
+## V3.1 · 28/12/2026
+
+- **Table en paysage** : tout l'écran, la main sur une seule rangée et les cartes du pli côte à côte.
+- **Pli plus grand**, en portrait comme en paysage.
+- Les autres écrans s'adaptent aussi au paysage.
+
 ## V3.0 · 28/12/2026
 
 - **Tu peux jouer au tarot dans l'appli**, contre 2, 3 ou 4 robots : enchères, chien, écart, roi appelé à 5, poignées, chelem et petit au bout.
