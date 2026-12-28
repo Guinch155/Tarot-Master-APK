@@ -32,3 +32,17 @@ jobs:
             gh release create "$TAG" --title "Petit au Bout V$V" --notes-file notes.md --target "$GITHUB_SHA"
           fi
           gh release upload "$TAG" "$APK" --clobber
+      # Les deux dépôts ont les mêmes releases : le dépôt du code reprend celles qui lui manquent depuis le dépôt public.
+      - name: Rattraper les releases manquantes
+        if: github.repository == 'Guinch155/Tarot-Master'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          S=Guinch155/Tarot-Master-APK; COURANT="v$(jq -r .nom version.json)"
+          for T in $(gh api "repos/$S/releases?per_page=100" -q 'reverse|.[].tag_name'); do
+            gh release view "$T" >/dev/null 2>&1 && continue
+            mkdir -p "rel/$T"; gh release download "$T" -R "$S" -D "rel/$T"
+            gh release view "$T" -R "$S" --json body -q .body > "rel/$T.md"
+            gh release create "$T" "rel/$T"/* --title "$(gh release view "$T" -R "$S" --json name -q .name)" --notes-file "rel/$T.md" --latest=false
+          done
+          gh release edit "$COURANT" --latest

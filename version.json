@@ -1,8 +1,9 @@
 {
-  "code": 26,
-  "nom": "4.6",
-  "notes": "Gros émoji au milieu, sons discrets, chat amélioré.",
-  "fichier": "Petit-au-Bout-4.6.apk",
-  "taille": 6658658,
-  "sha256": "c32da6be99ac8aba156204ded74a63b3c3360c6aeb4e36204c527045ab3733d5"
+  "code": 27,
+  "nom": "4.7",
+  "notes": "Français ou anglais selon l'appareil, prénoms sous les cartes, barre noire.",
+  "notesEn": "In English when your device isn't in French, names under the cards, black status bar.",
+  "fichier": "Petit-au-Bout-4.7.apk",
+  "taille": 6675169,
+  "sha256": "749e3c498c304017823e4ae8f53de55ec178adc907f3d3daf57691d21a6ec2a7"
 }

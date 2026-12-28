@@ -1,5 +1,11 @@
 # Nouveautés
 
+## V4.7 · 28/12/2026
+
+- **Français ou anglais** : l'appli suit la langue du téléphone ou de l'ordinateur. Français si l'appareil est en français, anglais sinon, règles du jeu comprises.
+- En paysage, le prénom est écrit juste sous la carte : il ne la couvre plus. Une carte levée ne le cache pas non plus.
+- Sur Android, la barre de notifications et la barre du bas sont noires.
+
 ## V4.6 · 28/12/2026
 
 - **« À toute la table »** : un seul gros émoji au milieu, avec le nom de l'envoyeur, au lieu d'un émoji sur chaque joueur.
