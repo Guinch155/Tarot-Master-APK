@@ -122,7 +122,7 @@ Les calculs sont vérifiés avec les exemples chiffrés du règlement et sur plu
 
 - Tes parties sont enregistrées **sur ton téléphone**. Selon tes réglages, la sauvegarde d'Android peut en garder une copie dans ton compte Google.
 - Aucun compte, aucune publicité, aucune mesure d'audience.
-- **Internet** sert seulement à chercher et télécharger les mises à jour sur GitHub. Sans connexion, l'appli marche normalement.
+- **Internet** sert aux mises à jour sur GitHub et aux tables en famille. Sans connexion, le comptage et les parties contre les robots marchent normalement.
 - L'appli refuse une mise à jour abîmée, et Android refuse celle qui n'a pas la même signature.
 
 <a id="faq"></a>
