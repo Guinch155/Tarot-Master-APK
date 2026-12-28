@@ -1,8 +1,8 @@
 {
-  "code": 21,
-  "nom": "4.1",
-  "notes": "Temps limité pour jouer avec compte à rebours, règles accessibles à la table, paysage corrigé sur iPhone.",
-  "fichier": "Petit-au-Bout-4.1.apk",
-  "taille": 6646178,
-  "sha256": "5a3dbeb90146376857ad7a95c26489364f8cf73dd35528244ffeea91904f2ea8"
+  "code": 22,
+  "nom": "4.2",
+  "notes": "Envoyez un selfie à un joueur : touchez sa tête, puis Selfie. Lui seul le voit, dix secondes.",
+  "fichier": "Petit-au-Bout-4.2.apk",
+  "taille": 6650274,
+  "sha256": "5159c3b51b0bad0a99a9317ec390a07d058758fe6ad8075e2649322a29f46137"
 }

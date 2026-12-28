@@ -1,5 +1,10 @@
 # Nouveautés
 
+## V4.2 · 28/12/2026
+
+- **Envoyer un selfie** : touchez la tête d'un joueur, puis « Selfie » ou « Image ». Lui seul voit la photo, dix secondes. Elle n'est enregistrée ni sur le serveur, ni dans l'appli.
+- Photos de profil plus nettes sur Android : l'appli reçoit la vraie photo, et non une vignette.
+
 ## V4.1 · 28/12/2026
 
 - **Temps pour jouer** dans les tables en famille : 20 secondes, 30 secondes, 1 minute ou sans limite. Un anneau se vide autour du portrait de celui qui doit jouer, et une grande barre s'affiche chez lui. Temps écoulé, un robot joue la carte.
