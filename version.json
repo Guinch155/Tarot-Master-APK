@@ -1,9 +1,9 @@
 {
-  "code": 34,
-  "nom": "5.0.1",
-  "notes": "Dans une table, l'admin peut supprimer une partie terminée.",
-  "notesEn": "At a table, the admin can delete a finished game.",
-  "fichier": "Petit-au-Bout-5.0.1.apk",
-  "taille": 6634276,
-  "sha256": "391424b41628f340a55cce961efc8b4307e092e6182006d65e830024900b8eef"
+  "code": 35,
+  "nom": "5.1",
+  "notes": "Cartes en main bien plus lisibles. Le chien reste visible jusqu'à la première carte. Chat à fermer d'un geste.",
+  "notesEn": "Much easier-to-read hand. The dog stays visible until the first card. Swipe the chat away.",
+  "fichier": "Petit-au-Bout-5.1.apk",
+  "taille": 6638435,
+  "sha256": "384496b15f1058ff754295638ac62d683d24247e7984cdce5581943bf5179040"
 }

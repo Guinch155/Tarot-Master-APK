@@ -1,5 +1,13 @@
 # Nouveautés
 
+## V5.1 · 29/12/2026
+
+- **Main bien plus lisible** : de grandes cartes en rangées droites, avec le numéro et le signe toujours visibles. Moins il en reste, plus on en voit.
+- **Le chien reste étalé** au milieu du tapis jusqu'à la première carte jouée.
+- **Chat et fenêtres** : sur un écran tactile, on les ferme en les faisant glisser vers le bas. Une flèche animée montre le geste. À la souris, la croix reste.
+- **Invitations** : l'animation d'ouverture se joue aussi pour les personnes qui arrivent par un lien.
+- **Salle d'attente** : plus de places vides en trop quand des personnes de la table sont hors ligne.
+
 ## V5.0.1 · 29/12/2026
 
 - **Supprimer une partie terminée** d'une table : bouton sous les scores, réservé à l'admin. La table reste ouverte, et les autres joueurs gardent leur copie des scores.
