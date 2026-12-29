@@ -1,5 +1,10 @@
 # Nouveautés
 
+## V4.9.2 · 29/12/2026
+
+- « C'est à vous » est écrit juste au-dessus de vos cartes.
+- Cartes de la table et de la main un peu plus petites : plus de place pour les joueurs et le dernier pli.
+
 ## V4.9.1 · 29/12/2026
 
 - Compteur attaque contre défense bien plus discret : une petite ligne et un filet de couleur.

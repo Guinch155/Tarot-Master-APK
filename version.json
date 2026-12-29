@@ -1,9 +1,9 @@
 {
-  "code": 30,
-  "nom": "4.9.1",
-  "notes": "Compteur de points plus discret.",
-  "notesEn": "Smaller, more discreet points counter.",
-  "fichier": "Petit-au-Bout-4.9.1.apk",
+  "code": 31,
+  "nom": "4.9.2",
+  "notes": "« C'est à vous » au-dessus de vos cartes, cartes un peu plus petites.",
+  "notesEn": "“Your turn” shown above your cards, slightly smaller cards.",
+  "fichier": "Petit-au-Bout-4.9.2.apk",
   "taille": 6679265,
-  "sha256": "3df8ae411ee7d1c5bf0d47d42277cf9c09f0b3dea1c67002086acfb39007d468"
+  "sha256": "d31b0dcd1359591692fa57c6553490d45227f415f785ad5832a8ef8afc68041b"
 }
