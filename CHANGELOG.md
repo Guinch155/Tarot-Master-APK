@@ -1,5 +1,11 @@
 # Nouveautés
 
+## V4.8 · 29/12/2026
+
+- **Score en direct** : les points ramassés par l'attaque et la défense, avec le nombre à atteindre, et le total de la partie sur chaque joueur.
+- **Dernier pli toujours visible** à gauche de la table. On le replie d'un toucher, et l'appli retient ce choix. Toucher les cartes l'agrandit.
+- **Son des cartes** refait : la carte glisse sur le tapis puis se pose, sans claquement.
+
 ## V4.7 · 28/12/2026
 
 - **Français ou anglais** : l'appli suit la langue du téléphone ou de l'ordinateur. Français si l'appareil est en français, anglais sinon, règles du jeu comprises.

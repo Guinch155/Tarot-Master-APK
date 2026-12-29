@@ -1,9 +1,9 @@
 {
-  "code": 27,
-  "nom": "4.7",
-  "notes": "Français ou anglais selon l'appareil, prénoms sous les cartes, barre noire.",
-  "notesEn": "In English when your device isn't in French, names under the cards, black status bar.",
-  "fichier": "Petit-au-Bout-4.7.apk",
-  "taille": 6675169,
-  "sha256": "749e3c498c304017823e4ae8f53de55ec178adc907f3d3daf57691d21a6ec2a7"
+  "code": 28,
+  "nom": "4.8",
+  "notes": "Score en direct, dernier pli toujours visible, son des cartes plus réaliste.",
+  "notesEn": "Live score, last trick always visible, more realistic card sound.",
+  "fichier": "Petit-au-Bout-4.8.apk",
+  "taille": 6679265,
+  "sha256": "408fac3ad8b15dc48c8607e35fb42c7807364db7a3ba032b0907bdc6c1ef3b2c"
 }
