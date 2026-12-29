@@ -1,5 +1,9 @@
 # Nouveautés
 
+## V5.3.1 · 29/12/2026
+
+- **Main** : chaque rangée montre exactement la même hauteur de carte, celle du haut comme celle du bas.
+
 ## V5.3 · 29/12/2026
 
 - **Garder son profil** : un bouton vous envoie un message, à vous-même. Sur un nouveau téléphone, touchez son lien, ou écrivez son code : vous retrouvez votre prénom, votre photo et vos tables.

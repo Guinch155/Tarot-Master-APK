@@ -1,9 +1,9 @@
 {
-  "code": 37,
-  "nom": "5.3",
-  "notes": "Gardez votre profil : un message à vous-même, et vous le retrouvez sur un autre téléphone.",
-  "notesEn": "Keep your profile: send yourself a message and get it back on another phone.",
-  "fichier": "Petit-au-Bout-5.3.apk",
+  "code": 38,
+  "nom": "5.3.1",
+  "notes": "Main : chaque rangée montre la même hauteur de carte.",
+  "notesEn": "Hand: every row shows the same height of card.",
+  "fichier": "Petit-au-Bout-5.3.1.apk",
   "taille": 6642531,
-  "sha256": "9710ef12d3cb7ca3a5cf2149a04a439a9e40f01fd4e64139b25cbce368bae226"
+  "sha256": "1ef46d33fcd827fd432dcaaa67d9573f72afe6c7a5ac2fd9426f6869618cb8b6"
 }
