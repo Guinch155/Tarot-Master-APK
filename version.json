@@ -1,9 +1,9 @@
 {
-  "code": 40,
-  "nom": "6.0",
-  "notes": "Nouveau menu, niveaux, prestiges, cadres camouflés, emblèmes, trophées et classement de la table.",
-  "notesEn": "New menu, levels, prestiges, camo frames, emblems, trophies and table ranking.",
-  "fichier": "Petit-au-Bout-6.0.apk",
-  "taille": 7788467,
-  "sha256": "02e1753e142fa527de55cd2b7cce89a8670e80c274c02b3f9264303f9d45fce3"
+  "code": 41,
+  "nom": "6.1",
+  "notes": "Continuer avec Google : prêt pour retrouver son profil sans code.",
+  "notesEn": "Continue with Google: ready to find your profile without a code.",
+  "fichier": "Petit-au-Bout-6.1.apk",
+  "taille": 7792563,
+  "sha256": "963afdc1c339b1068d45e511f5587d551f5403bc59a3062e3767d9014133822f"
 }

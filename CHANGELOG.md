@@ -1,5 +1,9 @@
 # Nouveautés
 
+## V6.1 · 29/12/2026
+
+- **Continuer avec Google** : reliez votre profil à votre compte Google, et retrouvez-le sur n'importe quel téléphone, sans code. Ni l'adresse ni le nom Google ne sont demandés. Le bouton apparaît dès que l'auteur a ouvert la connexion chez Google.
+
 ## V6.0 · 29/12/2026
 
 - **Nouveau menu** : votre carte de joueur en haut, vos tables en ligne juste dessous, puis le jeu sans connexion. En bas, quatre onglets : Jouer, Collection, Trophées, Scores.
