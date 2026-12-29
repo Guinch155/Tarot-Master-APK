@@ -1,9 +1,9 @@
 {
-  "code": 39,
-  "nom": "5.3.2",
-  "notes": "Émoticônes dans un tiroir en bas. Votre décompte reste visible dans le chat et les émoticônes.",
-  "notesEn": "Emojis in a bottom drawer. Your countdown stays visible in the chat and emojis.",
-  "fichier": "Petit-au-Bout-5.3.2.apk",
-  "taille": 6642531,
-  "sha256": "c156507c0d6e8e57d9310fe2ffc0edacc713276e7375302d97f760b0c71b3037"
+  "code": 40,
+  "nom": "6.0",
+  "notes": "Nouveau menu, niveaux, prestiges, cadres camouflés, emblèmes, trophées et classement de la table.",
+  "notesEn": "New menu, levels, prestiges, camo frames, emblems, trophies and table ranking.",
+  "fichier": "Petit-au-Bout-6.0.apk",
+  "taille": 7788467,
+  "sha256": "02e1753e142fa527de55cd2b7cce89a8670e80c274c02b3f9264303f9d45fce3"
 }

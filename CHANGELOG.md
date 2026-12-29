@@ -1,5 +1,15 @@
 # Nouveautés
 
+## V6.0 · 29/12/2026
+
+- **Nouveau menu** : votre carte de joueur en haut, vos tables en ligne juste dessous, puis le jeu sans connexion. En bas, quatre onglets : Jouer, Collection, Trophées, Scores.
+- **Niveaux** : chaque donne en ligne rapporte de l'expérience. 50 niveaux, puis 10 prestiges de 50 niveaux, puis Maître du prestige jusqu'au niveau 1000.
+- **Collection** : cadres camouflés, emblèmes, dos de cartes, tapis et titres. Tout se débloque avec l'expérience, rien ne s'achète. Un objet secret dans chaque catégorie.
+- **À table**, chacun voit le cadre et l'emblème des autres.
+- **Pièces** : elles montent et descendent avec vos points, et font le classement de la table.
+- **Treize trophées** à gagner.
+- **Changer de téléphone** : un code court à noter remplace le message à s'envoyer.
+
 ## V5.3.2 · 29/12/2026
 
 - **Émoticônes** : elles s'ouvrent dans un tiroir en bas, qu'on ferme en le glissant. La table reste visible.
