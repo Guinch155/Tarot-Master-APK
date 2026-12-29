@@ -1,5 +1,9 @@
 # Nouveautés
 
+## V5.0.1 · 29/12/2026
+
+- **Supprimer une partie terminée** d'une table : bouton sous les scores, réservé à l'admin. La table reste ouverte, et les autres joueurs gardent leur copie des scores.
+
 ## V5.0 · 29/12/2026
 
 - **Les vraies cartes du tarot** : le jeu Grimaud de 1898, restauré, avec de gros numéros et de grosses lettres dans les coins.
