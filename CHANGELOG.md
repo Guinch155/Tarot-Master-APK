@@ -1,5 +1,10 @@
 # Nouveautés
 
+## V4.9 · 29/12/2026
+
+- **Poignée** : plus de question à laquelle répondre. Pour la garder secrète, on joue sa carte. Pour la montrer, on touche « Montrer ma poignée », puis on joue.
+- **Compteur** : seulement l'attaque contre la défense. Le tableau des scores de la partie est derrière le bouton « ? ».
+
 ## V4.8 · 29/12/2026
 
 - **Score en direct** : les points ramassés par l'attaque et la défense, avec le nombre à atteindre, et le total de la partie sur chaque joueur.

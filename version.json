@@ -1,9 +1,9 @@
 {
-  "code": 28,
-  "nom": "4.8",
-  "notes": "Score en direct, dernier pli toujours visible, son des cartes plus réaliste.",
-  "notesEn": "Live score, last trick always visible, more realistic card sound.",
-  "fichier": "Petit-au-Bout-4.8.apk",
+  "code": 29,
+  "nom": "4.9",
+  "notes": "Poignée plus simple, compteur attaque contre défense, scores dans le bouton ?.",
+  "notesEn": "Simpler handful, attack versus defence counter, scores behind the ? button.",
+  "fichier": "Petit-au-Bout-4.9.apk",
   "taille": 6679265,
-  "sha256": "408fac3ad8b15dc48c8607e35fb42c7807364db7a3ba032b0907bdc6c1ef3b2c"
+  "sha256": "602b6f75f875723706f8881986e4e16ea10352539162b9e7386148ce10e739ad"
 }
