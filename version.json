@@ -1,9 +1,9 @@
 {
-  "code": 29,
-  "nom": "4.9",
-  "notes": "Poignée plus simple, compteur attaque contre défense, scores dans le bouton ?.",
-  "notesEn": "Simpler handful, attack versus defence counter, scores behind the ? button.",
-  "fichier": "Petit-au-Bout-4.9.apk",
+  "code": 30,
+  "nom": "4.9.1",
+  "notes": "Compteur de points plus discret.",
+  "notesEn": "Smaller, more discreet points counter.",
+  "fichier": "Petit-au-Bout-4.9.1.apk",
   "taille": 6679265,
-  "sha256": "602b6f75f875723706f8881986e4e16ea10352539162b9e7386148ce10e739ad"
+  "sha256": "3df8ae411ee7d1c5bf0d47d42277cf9c09f0b3dea1c67002086acfb39007d468"
 }

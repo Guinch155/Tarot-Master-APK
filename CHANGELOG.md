@@ -1,5 +1,9 @@
 # Nouveautés
 
+## V4.9.1 · 29/12/2026
+
+- Compteur attaque contre défense bien plus discret : une petite ligne et un filet de couleur.
+
 ## V4.9 · 29/12/2026
 
 - **Poignée** : plus de question à laquelle répondre. Pour la garder secrète, on joue sa carte. Pour la montrer, on touche « Montrer ma poignée », puis on joue.
