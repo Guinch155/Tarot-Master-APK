@@ -1,5 +1,11 @@
 # Nouveautés
 
+## V6.2 · 29/12/2026
+
+- **Photo de profil** : le cadre ne la rogne plus. « Recadrer ma photo » permet de la déplacer, l'agrandir ou la réduire à tout moment, avec le cadre autour.
+- **Des cosmétiques que tout le monde voit** : présentation des joueurs au début de la partie, emblèmes plus grands, fiche complète en touchant un portrait. Le donneur apporte ses cartes et son tapis à toute la table.
+- **Collection** : les objets verrouillés gardent leurs couleurs, avec un petit cadenas. On les touche pour les voir en grand.
+
 ## V6.1 · 29/12/2026
 
 - **Continuer avec Google** : reliez votre profil à votre compte Google, et retrouvez-le sur n'importe quel téléphone, sans code. Ni l'adresse ni le nom Google ne sont demandés. Le bouton apparaît dès que l'auteur a ouvert la connexion chez Google.

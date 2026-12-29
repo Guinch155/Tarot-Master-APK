@@ -1,9 +1,9 @@
 {
-  "code": 41,
-  "nom": "6.1",
-  "notes": "Continuer avec Google : prêt pour retrouver son profil sans code.",
-  "notesEn": "Continue with Google: ready to find your profile without a code.",
-  "fichier": "Petit-au-Bout-6.1.apk",
-  "taille": 7792563,
-  "sha256": "963afdc1c339b1068d45e511f5587d551f5403bc59a3062e3767d9014133822f"
+  "code": 42,
+  "nom": "6.2",
+  "notes": "Photo de profil à recadrer, présentation des joueurs, cartes et tapis du donneur, collection plus lisible.",
+  "notesEn": "Adjustable profile photo, player introductions, dealer’s cards and table, clearer collection.",
+  "fichier": "Petit-au-Bout-6.2.apk",
+  "taille": 7796659,
+  "sha256": "70ef917664a0cd997b455a67963c39023931ee66e7d73a83a7d1520b50e58d21"
 }
