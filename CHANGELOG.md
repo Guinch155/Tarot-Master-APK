@@ -1,5 +1,10 @@
 # Nouveautés
 
+## V5.3.2 · 29/12/2026
+
+- **Émoticônes** : elles s'ouvrent dans un tiroir en bas, qu'on ferme en le glissant. La table reste visible.
+- **Votre décompte** reste affiché dans les émoticônes et dans le chat.
+
 ## V5.3.1 · 29/12/2026
 
 - **Main** : chaque rangée montre exactement la même hauteur de carte, celle du haut comme celle du bas.

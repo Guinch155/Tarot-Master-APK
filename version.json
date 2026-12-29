@@ -1,9 +1,9 @@
 {
-  "code": 38,
-  "nom": "5.3.1",
-  "notes": "Main : chaque rangée montre la même hauteur de carte.",
-  "notesEn": "Hand: every row shows the same height of card.",
-  "fichier": "Petit-au-Bout-5.3.1.apk",
+  "code": 39,
+  "nom": "5.3.2",
+  "notes": "Émoticônes dans un tiroir en bas. Votre décompte reste visible dans le chat et les émoticônes.",
+  "notesEn": "Emojis in a bottom drawer. Your countdown stays visible in the chat and emojis.",
+  "fichier": "Petit-au-Bout-5.3.2.apk",
   "taille": 6642531,
-  "sha256": "1ef46d33fcd827fd432dcaaa67d9573f72afe6c7a5ac2fd9426f6869618cb8b6"
+  "sha256": "c156507c0d6e8e57d9310fe2ffc0edacc713276e7375302d97f760b0c71b3037"
 }
