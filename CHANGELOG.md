@@ -1,5 +1,9 @@
 # Nouveautés
 
+## V5.3 · 29/12/2026
+
+- **Garder son profil** : un bouton vous envoie un message, à vous-même. Sur un nouveau téléphone, touchez son lien, ou écrivez son code : vous retrouvez votre prénom, votre photo et vos tables.
+
 ## V5.2 · 29/12/2026
 
 - **Quelqu'un attend une place** : pendant la donne, son portrait s'affiche en haut de la table de tous les joueurs. On le touche pour voir qui attend ; l'admin peut redistribuer pour jouer ensemble.

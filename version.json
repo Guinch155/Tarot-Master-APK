@@ -1,9 +1,9 @@
 {
-  "code": 36,
-  "nom": "5.2",
-  "notes": "Cartes plus grandes. On voit qui attend une place. Le dernier pli se range et se ressort du doigt.",
-  "notesEn": "Bigger cards. See who's waiting for a seat. Swipe the last trick in and out.",
-  "fichier": "Petit-au-Bout-5.2.apk",
-  "taille": 6638435,
-  "sha256": "736f9ec2982ae35dca66b79a25c04d35d01cc7e37e131955a2c7a94661da7da7"
+  "code": 37,
+  "nom": "5.3",
+  "notes": "Gardez votre profil : un message à vous-même, et vous le retrouvez sur un autre téléphone.",
+  "notesEn": "Keep your profile: send yourself a message and get it back on another phone.",
+  "fichier": "Petit-au-Bout-5.3.apk",
+  "taille": 6642531,
+  "sha256": "9710ef12d3cb7ca3a5cf2149a04a439a9e40f01fd4e64139b25cbce368bae226"
 }
