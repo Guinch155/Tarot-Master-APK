@@ -1,5 +1,10 @@
 # Nouveautés
 
+## V4.9.3 · 29/12/2026
+
+- **Supprimer une table** pour tout le monde : menu ⋮ de la table, réservé à l'admin. Les scores restent sur chaque téléphone.
+- **Un seul admin par table** : lui seul règle la table, lance et arrête les parties. Il peut nommer quelqu'un d'autre en touchant son nom. S'il quitte la table, un autre admin est désigné ; s'il est seulement absent, une personne présente le remplace jusqu'à son retour.
+
 ## V4.9.2 · 29/12/2026
 
 - « C'est à vous » est écrit juste au-dessus de vos cartes.

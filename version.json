@@ -1,9 +1,9 @@
 {
-  "code": 31,
-  "nom": "4.9.2",
-  "notes": "« C'est à vous » au-dessus de vos cartes, cartes un peu plus petites.",
-  "notesEn": "“Your turn” shown above your cards, slightly smaller cards.",
-  "fichier": "Petit-au-Bout-4.9.2.apk",
+  "code": 32,
+  "nom": "4.9.3",
+  "notes": "Un seul admin par table, suppression d'une table.",
+  "notesEn": "One admin per table, delete a table.",
+  "fichier": "Petit-au-Bout-4.9.3.apk",
   "taille": 6679265,
-  "sha256": "d31b0dcd1359591692fa57c6553490d45227f415f785ad5832a8ef8afc68041b"
+  "sha256": "7fa00dd6bc299a000e41be66683667f255e0cf576e3e02a377d5b23fdccc8ca1"
 }
