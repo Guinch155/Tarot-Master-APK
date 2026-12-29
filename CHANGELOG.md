@@ -1,5 +1,12 @@
 # Nouveautés
 
+## V5.2 · 29/12/2026
+
+- **Quelqu'un attend une place** : pendant la donne, son portrait s'affiche en haut de la table de tous les joueurs. On le touche pour voir qui attend ; l'admin peut redistribuer pour jouer ensemble.
+- Dans la table, chacun voit qui joue et qui attend.
+- **Dernier pli** : on le pousse du doigt vers le bord gauche pour le ranger, on le tire pour le ressortir. Un toucher marche aussi.
+- **Cartes du pli plus grandes** en paysage, et **cartes en main plus grandes** en portrait, sans rien masquer.
+
 ## V5.1 · 29/12/2026
 
 - **Main bien plus lisible** : de grandes cartes en rangées droites, avec le numéro et le signe toujours visibles. Moins il en reste, plus on en voit.

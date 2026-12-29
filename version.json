@@ -1,9 +1,9 @@
 {
-  "code": 35,
-  "nom": "5.1",
-  "notes": "Cartes en main bien plus lisibles. Le chien reste visible jusqu'à la première carte. Chat à fermer d'un geste.",
-  "notesEn": "Much easier-to-read hand. The dog stays visible until the first card. Swipe the chat away.",
-  "fichier": "Petit-au-Bout-5.1.apk",
+  "code": 36,
+  "nom": "5.2",
+  "notes": "Cartes plus grandes. On voit qui attend une place. Le dernier pli se range et se ressort du doigt.",
+  "notesEn": "Bigger cards. See who's waiting for a seat. Swipe the last trick in and out.",
+  "fichier": "Petit-au-Bout-5.2.apk",
   "taille": 6638435,
-  "sha256": "384496b15f1058ff754295638ac62d683d24247e7984cdce5581943bf5179040"
+  "sha256": "736f9ec2982ae35dca66b79a25c04d35d01cc7e37e131955a2c7a94661da7da7"
 }
