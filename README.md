@@ -14,9 +14,9 @@
 
 ### [⬇️ Télécharger l'APK](https://github.com/Guinch155/Tarot-Master-APK/raw/main/Petit-au-Bout.apk)
 
-<img src="docs/images/intro.webp" alt="Vidéo d'ouverture : le joueur abat le Petit sur le dernier pli" width="270">
+<img src="docs/images/intro.webp" alt="Animation d'ouverture : les cartes s'ouvrent en roue, puis le Petit claque sur le tapis" width="270">
 
-<sub>La vidéo d'ouverture : le Petit, joué au dernier pli.</sub>
+<sub>L'animation d'ouverture, avec les vraies cartes de 1898.</sub>
 
 </div>
 
@@ -41,7 +41,7 @@ Deux usages, au choix dès l'accueil. **Jouer au tarot** en famille, chacun sur 
 
 <table>
 <tr>
-<td width="33%"><img src="docs/images/jeu.webp" alt="La table de jeu"><br><b>Jouer</b> : ta main, le pli et tes adversaires, avec un jeu de 78 cartes dessiné pour l'appli.</td>
+<td width="33%"><img src="docs/images/jeu.webp" alt="La table de jeu"><br><b>Jouer</b> : ta main, le pli et tes adversaires, avec les vraies cartes du tarot : le jeu Grimaud de 1898, restauré.</td>
 <td width="33%"><img src="docs/images/chien.webp" alt="Le chien"><br><b>Le chien</b> : retourné sur le tapis avant l'écart.</td>
 <td width="33%"><img src="docs/images/petit-au-bout.webp" alt="Le petit au bout"><br><b>Le petit au bout</b> : gros plan et éclats dorés.</td>
 </tr>
@@ -111,8 +111,6 @@ Les calculs sont vérifiés avec les exemples chiffrés du règlement et sur plu
 
 ## ⚠️ Limites à connaître
 
-- Pas encore de partie en ligne à plusieurs téléphones.
-- Pas de version iPhone ni ordinateur.
 - Pas de jeu à 6 joueurs ou plus, ni de joueur « mort ».
 - Les parties ne passent pas d'un téléphone à l'autre dans l'appli.
 

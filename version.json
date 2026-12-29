@@ -1,9 +1,9 @@
 {
-  "code": 32,
-  "nom": "4.9.3",
-  "notes": "Un seul admin par table, suppression d'une table.",
-  "notesEn": "One admin per table, delete a table.",
-  "fichier": "Petit-au-Bout-4.9.3.apk",
-  "taille": 6679265,
-  "sha256": "7fa00dd6bc299a000e41be66683667f255e0cf576e3e02a377d5b23fdccc8ca1"
+  "code": 33,
+  "nom": "5.0",
+  "notes": "Les vraies cartes du tarot, avec de gros numéros. Nouveau logo, nouvelle ouverture et vrais sons de cartes.",
+  "notesEn": "Real tarot cards with big numbers. New logo, new opening and real card sounds.",
+  "fichier": "Petit-au-Bout-5.0.apk",
+  "taille": 6634276,
+  "sha256": "eb755ecd40e686c4c16ccadacd1b471ad5bb101630062afe7ad2dd532d817b29"
 }

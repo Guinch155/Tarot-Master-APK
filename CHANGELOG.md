@@ -1,5 +1,14 @@
 # Nouveautés
 
+## V5.0 · 29/12/2026
+
+- **Les vraies cartes du tarot** : le jeu Grimaud de 1898, restauré, avec de gros numéros et de grosses lettres dans les coins.
+- **Nouveau logo** et **nouvelle animation d'ouverture**, avec ces cartes.
+- **Vrais sons de cartes**, enregistrés, à la place des sons fabriqués.
+- L'indicateur de tour est plus gros. Il s'efface pendant le chien, l'appel du roi et la distribution.
+- Chaque carte du pli laisse voir le coin des autres.
+- **Admin absent** depuis plus de douze heures : la première personne présente prend sa place.
+
 ## V4.9.3 · 29/12/2026
 
 - **Supprimer une table** pour tout le monde : menu ⋮ de la table, réservé à l'admin. Les scores restent sur chaque téléphone.
