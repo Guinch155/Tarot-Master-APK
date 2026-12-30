@@ -1,5 +1,12 @@
 # Nouveautés
 
+## V6.5.1 · 30/12/2026
+
+- Les codes de profil et de table se tapent de nouveau normalement sur Android : les lettres ne se mélangent plus.
+- Sur ordinateur, on passe du chat aux règles ou aux émojis en un seul clic. Le même bouton ouvre et referme.
+- Sur ordinateur, les écrans du menu sont plus compacts : la salle d'attente tient sur trois colonnes, sans défiler.
+- **Plus de robot à votre place pour rien** : seul contre des robots, il n'y a plus de compte à rebours. À plusieurs, lire les règles donne une minute de plus à votre tour, et fermer les règles vous rend la main.
+
 ## V6.5 · 30/12/2026
 
 - **Sur ordinateur** : un QR code à scanner avec le téléphone où l'on joue déjà, et le profil s'ouvre directement sur l'ordinateur.

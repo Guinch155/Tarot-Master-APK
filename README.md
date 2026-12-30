@@ -66,6 +66,17 @@ Petit au Bout sert à **jouer au tarot** en ligne avec tes proches, ou seul cont
 
 <p align="center"><img src="docs/images/paysage.webp" alt="La table, téléphone couché" width="720"></p>
 
+**Sur ordinateur**
+
+<table>
+<tr>
+<td width="50%"><img src="docs/images/pc-accueil.webp" alt="Accueil sur ordinateur"><br><b>L'accueil</b> : le menu à gauche, ta table au centre, ton joueur et tes amis à droite.</td>
+<td width="50%"><img src="docs/images/pc-salon.webp" alt="Salle d'attente sur ordinateur"><br><b>La salle d'attente</b> : joueurs, scores, classement et réglages sur un seul écran.</td>
+</tr>
+</table>
+
+<p align="center"><img src="docs/images/pc-table.webp" alt="La table sur ordinateur, chat ouvert à côté" width="720"></p>
+
 <sub>Joueurs, niveaux et scores inventés.</sub>
 
 <a id="installer"></a>
@@ -103,9 +114,15 @@ Petit au Bout sert à **jouer au tarot** en ligne avec tes proches, ou seul cont
 - **Mes amis** : l'accueil montre qui est en ligne, à table ou en train de jouer. On rejoint un ami, ou on l'appelle à jouer.
 - **La table reste ouverte** : on y revient quand on veut, avec les mêmes personnes et les mêmes scores.
 - **Places libres** : des robots complètent la table, et remplacent celui qui s'absente ou perd le réseau. Il reprend sa place en revenant.
-- **Temps limité** à chaque tour, pour que la partie avance.
+- **Temps limité** à chaque tour, pour que la partie avance. Pas de compte à rebours quand on est seul contre des robots, et une minute de plus quand on ouvre les règles.
 - **Un admin** par table : il peut nommer quelqu'un d'autre, retirer une personne, renommer ou supprimer la table.
 - **Se promener** dans tout le jeu depuis la salle d'attente : la partie rappelle tout le monde quand elle commence.
+
+### 💻 Sur ordinateur
+
+- **Un écran fait pour ça** : le menu, la table et les cartes suivent la taille de la fenêtre, et l'essentiel tient sans défiler.
+- **Chat, règles et émojis à côté de la table** : ils ne cachent ni les cartes, ni le temps restant. Un clic suffit pour passer de l'un à l'autre.
+- **Ton profil en un scan** : l'ordinateur affiche un QR code, ton téléphone le scanne, et tu retrouves ton prénom, ta photo, tes tables et ton niveau.
 
 ### 🃏 Le jeu
 

@@ -1,9 +1,9 @@
 {
-  "code": 46,
-  "nom": "6.5",
-  "notes": "Version PC repensée : menu pleine largeur, table agrandie, chat à côté, et profil ouvert en scannant un QR code.",
-  "notesEn": "Reworked PC version: full-width menu, bigger table, side chat, and sign-in by scanning a QR code.",
-  "fichier": "Petit-au-Bout-6.5.apk",
+  "code": 47,
+  "nom": "6.5.1",
+  "notes": "Les codes se tapent de nouveau normalement. Sur ordinateur, les menus tiennent sans défiler et on passe du chat aux règles en un clic. Plus de robot à votre place quand vous lisez les règles.",
+  "notesEn": "Codes can be typed normally again. On a computer, menus fit without scrolling and one click switches from chat to rules. No more robot taking your place while you read the rules.",
+  "fichier": "Petit-au-Bout-6.5.1.apk",
   "taille": 8296610,
-  "sha256": "9b1cb3e2d9a34f9de1ae175c481df3adab3684b614d8a79d9fd293822907ac11"
+  "sha256": "1957d6e3c24ebaf28a49c2654a3e406ca4bd0b3af94c1598406f475e0e50ff14"
 }
