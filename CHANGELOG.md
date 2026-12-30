@@ -1,5 +1,14 @@
 # Nouveautés
 
+## V6.5 · 30/12/2026
+
+- **Sur ordinateur** : un QR code à scanner avec le téléphone où l'on joue déjà, et le profil s'ouvre directement sur l'ordinateur.
+- Le téléphone et l'ordinateur gardent le même prénom, la même photo et les mêmes tables.
+- **Un vrai menu pour ordinateur** : navigation à gauche, votre table au centre, votre joueur et vos amis à droite. Collection, trophées, scores et salle d'attente utilisent toute la largeur.
+- **Tout est plus grand sur ordinateur et tablette** : joueurs, main, boutons et menus suivent la taille de l'écran. Les cartes du pli, elles, sont moins envahissantes.
+- **Chat, émojis et règles s'ouvrent à côté de la table** : ils ne cachent plus ni les cartes, ni le compte à rebours.
+- **Ouverture en grand format** pour les écrans larges, et tapis redessinés en haute définition.
+
 ## V6.4.1 · 30/12/2026
 
 - Le compte à rebours ne couvre plus la consigne « À vous ».

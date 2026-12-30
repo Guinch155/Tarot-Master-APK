@@ -1,9 +1,9 @@
 {
-  "code": 45,
-  "nom": "6.4.1",
-  "notes": "Le compte à rebours ne couvre plus la consigne, et les emblèmes restent à leur place.",
-  "notesEn": "The countdown no longer covers the hint, and emblems stay in place.",
-  "fichier": "Petit-au-Bout-6.4.1.apk",
-  "taille": 7800815,
-  "sha256": "c0d96969e445dfed16c64c29c2f89dd5de8efcfb5150064938e78e945ec44fbf"
+  "code": 46,
+  "nom": "6.5",
+  "notes": "Version PC repensée : menu pleine largeur, table agrandie, chat à côté, et profil ouvert en scannant un QR code.",
+  "notesEn": "Reworked PC version: full-width menu, bigger table, side chat, and sign-in by scanning a QR code.",
+  "fichier": "Petit-au-Bout-6.5.apk",
+  "taille": 8296610,
+  "sha256": "9b1cb3e2d9a34f9de1ae175c481df3adab3684b614d8a79d9fd293822907ac11"
 }

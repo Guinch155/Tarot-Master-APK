@@ -78,7 +78,7 @@ Petit au Bout sert à **jouer au tarot** en ligne avec tes proches, ou seul cont
 |---|---|---|
 | 🤖 **Android** | Télécharge **[Petit-au-Bout.apk](https://github.com/Guinch155/Tarot-Master-APK/raw/main/Petit-au-Bout.apk)**, ouvre-le et autorise l'installation | Android 7 ou plus récent. Play Protect peut avertir, car l'appli ne vient pas du Play Store |
 | 🍎 **iPhone, iPad** | Ouvre **[le jeu](https://petit-au-bout.guinch-stream.workers.dev)** dans Safari, puis Partager → **Sur l'écran d'accueil** | Il s'ouvre ensuite comme une appli |
-| 💻 **Windows, Mac, Linux** | Ouvre **[le jeu](https://petit-au-bout.guinch-stream.workers.dev)** dans ton navigateur | Chrome et Edge peuvent aussi l'installer comme une application |
+| 💻 **Windows, Mac, Linux** | Ouvre **[le jeu](https://petit-au-bout.guinch-stream.workers.dev)** dans ton navigateur | Scanne le QR code avec ton téléphone pour retrouver ton profil. Chrome et Edge peuvent aussi l'installer comme une application |
 
 **Mettre à jour** : le jeu te propose lui-même les nouvelles versions, touche **Mettre à jour**. Sur Android, **ne désinstalle pas** l'appli avant : ça efface les parties gardées sur le téléphone.
 
@@ -189,6 +189,8 @@ Les calculs sont vérifiés avec les exemples chiffrés du règlement et sur plu
 **On peut mélanger Android, iPhone et PC ?** Oui, à la même table.
 
 **Je change de téléphone.** Touche ton nom, puis **Voir mon code**. Sur le nouveau, touche **J'ai déjà un profil** et tape-le.
+
+**Je veux jouer sur mon ordinateur avec mon profil.** Ouvre le jeu sur l'ordinateur, touche **Se connecter avec mon téléphone** et scanne le QR code avec l'appareil photo.
 
 **Quelqu'un quitte en pleine partie.** Un robot joue à sa place jusqu'à son retour.
 

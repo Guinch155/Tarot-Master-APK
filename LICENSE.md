@@ -114,3 +114,4 @@ The **licensor** is the individual or entity offering these terms, and the **sof
 
 - **Cartes** : tarot nouveau édité par B.-P. Grimaud en 1898, œuvre du domaine public. Numérisation : source gallica.bnf.fr / Bibliothèque nationale de France. Les images ont été restaurées et les repères des coins ajoutés pour l'appli.
 - **Sons des cartes** : « Casino Audio » de Kenney (kenney.nl), domaine public (CC0).
+- **QR code** : « qrcode-generator » de Kazuhiko Arase, licence MIT.
