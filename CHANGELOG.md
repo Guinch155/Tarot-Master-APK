@@ -1,5 +1,9 @@
 # Nouveautés
 
+## V6.4 · 30/12/2026
+
+- **Mes amis** : l'accueil montre les gens de vos tables, avec une pastille verte quand ils sont en ligne, à table ou en train de jouer. On les touche pour les rejoindre, les appeler à jouer ou leur envoyer le lien.
+
 ## V6.3 · 30/12/2026
 
 - **Tout le jeu dès l'invitation** : les onglets Jouer, Collection, Trophées et Scores sont aussi dans la salle d'attente. On s'y promène sans quitter la table, et le jeu ramène tout le monde quand la partie commence.

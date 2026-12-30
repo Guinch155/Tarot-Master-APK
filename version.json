@@ -1,9 +1,9 @@
 {
-  "code": 43,
-  "nom": "6.3",
-  "notes": "Tout le jeu accessible depuis la salle d’attente, et une vraie fin de donne : expérience animée, niveaux et objets en grand.",
-  "notesEn": "The whole game from the waiting room, and rewarding deal endings: animated XP, big level-ups and unlocks.",
-  "fichier": "Petit-au-Bout-6.3.apk",
-  "taille": 7800755,
-  "sha256": "6a1c3d8482efa33ac6fd585e5b8af167b7ce7622d23636960e9a07cc6acb30f8"
+  "code": 44,
+  "nom": "6.4",
+  "notes": "Mes amis : voyez qui est en ligne depuis l’accueil, rejoignez-les ou appelez-les à jouer.",
+  "notesEn": "My friends: see who’s online from the home screen, join them or call them to play.",
+  "fichier": "Petit-au-Bout-6.4.apk",
+  "taille": 7800815,
+  "sha256": "4da652dc78485693402c49dd99fb238ace268555906b3430415a09665eb7f917"
 }
