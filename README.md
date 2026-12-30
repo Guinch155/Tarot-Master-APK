@@ -58,6 +58,11 @@ Petit au Bout sert à **jouer au tarot** en ligne avec tes proches, ou seul cont
 <td width="33%"><img src="docs/images/trophees.webp" alt="Trophées"><br><b>Les trophées</b> : treize exploits à réussir.</td>
 </tr>
 <tr>
+<td width="33%"><img src="docs/images/classement.webp" alt="Classement"><br><b>Le classement</b> : rang, ratio et victoires de toute la famille.</td>
+<td width="33%"><img src="docs/images/profil.webp" alt="Profil d'un ami"><br><b>Le profil d'un ami</b> : ses chiffres face aux tiens.</td>
+<td width="33%"></td>
+</tr>
+<tr>
 <td width="33%"><img src="docs/images/scores.webp" alt="Feuille de marque"><br><b>La feuille de marque</b> : chaque donne et le total.</td>
 <td width="33%"><img src="docs/images/donne.webp" alt="Saisie d'une donne"><br><b>Compter les points</b> : une question par écran.</td>
 <td width="33%"><img src="docs/images/calcul.webp" alt="Détail du calcul"><br><b>Voir le calcul</b> : chaque score expliqué ligne par ligne.</td>
@@ -157,6 +162,16 @@ Petit au Bout sert à **jouer au tarot** en ligne avec tes proches, ou seul cont
 | Chelem | + 80 | + 32 |
 | Chaque proche à la table | + 5 | |
 
+**Classement et statistiques**
+
+| | |
+|---|---|
+| **Profil d'un ami** | Niveau, rang, trophées et ses chiffres face aux tiens : touche son nom |
+| **Ratio V/D** | Victoires pour une défaite, sur toutes les donnes en ligne |
+| **Rang** | Valet, Cavalier, Dame, Roi, puis Le 21. Affiché après dix donnes à plusieurs |
+| **Cote** | Départ à 1000. Elle monte ou baisse à chaque donne à plusieurs, davantage contre plus fort que soi |
+
+- Seuls les gens de tes tables voient ton profil et tes statistiques.
 - L'expérience **ne baisse jamais**, même quand tu perds. Il faut environ un an de jeu régulier pour arriver au bout.
 - Les pièces sont **virtuelles** : elles ne s'achètent pas, ne se vendent pas et n'ouvrent droit à rien.
 - Chaque catégorie cache **un objet secret**. À toi de le trouver.

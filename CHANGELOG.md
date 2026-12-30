@@ -1,5 +1,13 @@
 # Nouveautés
 
+## V6.6 · 30/12/2026
+
+- **Profil complet de vos amis** : touchez un ami, un joueur de la salle d'attente ou du classement. Niveau, rang, trophées, et ses statistiques face aux vôtres.
+- **Classement entre amis** : par rang, ratio victoires / défaites, victoires ou niveau.
+- **Rangs** : Valet, Cavalier, Dame, Roi, puis Le 21. La cote monte ou baisse à chaque donne jouée à plusieurs, davantage contre plus fort que soi. Contre des robots seuls, elle ne bouge pas.
+- **Nouvelles statistiques** : contrats réussis, défenses gagnées, meilleur score, donnes gagnées à plusieurs.
+- **Collection** : une pastille rouge indique dans quelle catégorie se trouvent les objets que vous venez de débloquer.
+
 ## V6.5.2 · 30/12/2026
 
 - Fin de donne : les coins dorés du cadre ne passent plus sur les scores ni sur « Retour au salon », surtout visibles avec Firefox sur ordinateur.
