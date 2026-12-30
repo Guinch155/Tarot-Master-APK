@@ -1,9 +1,9 @@
 {
-  "code": 42,
-  "nom": "6.2",
-  "notes": "Photo de profil à recadrer, présentation des joueurs, cartes et tapis du donneur, collection plus lisible.",
-  "notesEn": "Adjustable profile photo, player introductions, dealer’s cards and table, clearer collection.",
-  "fichier": "Petit-au-Bout-6.2.apk",
-  "taille": 7796659,
-  "sha256": "70ef917664a0cd997b455a67963c39023931ee66e7d73a83a7d1520b50e58d21"
+  "code": 43,
+  "nom": "6.3",
+  "notes": "Tout le jeu accessible depuis la salle d’attente, et une vraie fin de donne : expérience animée, niveaux et objets en grand.",
+  "notesEn": "The whole game from the waiting room, and rewarding deal endings: animated XP, big level-ups and unlocks.",
+  "fichier": "Petit-au-Bout-6.3.apk",
+  "taille": 7800755,
+  "sha256": "6a1c3d8482efa33ac6fd585e5b8af167b7ce7622d23636960e9a07cc6acb30f8"
 }

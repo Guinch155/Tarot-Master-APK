@@ -1,5 +1,10 @@
 # Nouveautés
 
+## V6.3 · 30/12/2026
+
+- **Tout le jeu dès l'invitation** : les onglets Jouer, Collection, Trophées et Scores sont aussi dans la salle d'attente. On s'y promène sans quitter la table, et le jeu ramène tout le monde quand la partie commence.
+- **Fin de donne** : l'expérience s'ajoute ligne par ligne, la barre se remplit et le prochain objet à gagner s'affiche. Niveaux, objets et trophées arrivent en grand, avec le son.
+
 ## V6.2 · 29/12/2026
 
 - **Photo de profil** : le cadre ne la rogne plus. « Recadrer ma photo » permet de la déplacer, l'agrandir ou la réduire à tout moment, avec le cadre autour.
