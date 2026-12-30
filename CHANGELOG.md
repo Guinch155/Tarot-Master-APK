@@ -1,5 +1,10 @@
 # Nouveautés
 
+## V6.8 · 31/12/2026
+
+- **Thème sombre** : touchez la lune sur l'accueil, ou « Apparence » dans le menu de l'ordinateur. Clair, sombre, ou comme l'appareil.
+- Il s'applique partout : menus, salle d'attente, chat, règles, enchères, fin de donne et boutique.
+
 ## V6.7 · 31/12/2026
 
 - **La boutique** : 62 bêtises à envoyer pendant la partie. Tomates et tartes sur un joueur, confettis, corne de bateau, klaxon, trombone triste, animaux, tirades de Cyrano ou de Molière, et votre propre voix.

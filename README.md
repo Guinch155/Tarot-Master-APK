@@ -82,6 +82,8 @@ Petit au Bout sert à **jouer au tarot** en ligne avec tes proches, ou seul cont
 
 <p align="center"><img src="docs/images/pc-table.webp" alt="La table sur ordinateur, chat ouvert à côté" width="720"></p>
 
+<p align="center"><img src="docs/images/pc-sombre.webp" alt="L'accueil en thème sombre" width="720"><br><b>Le thème sombre</b> : à choisir avec la lune, sur l'accueil.</p>
+
 <sub>Joueurs, niveaux et scores inventés.</sub>
 
 <a id="installer"></a>
@@ -133,6 +135,7 @@ Petit au Bout sert à **jouer au tarot** en ligne avec tes proches, ou seul cont
 ### 🃏 Le jeu
 
 - **Tout le tarot** : enchères, chien, écart, roi appelé à 5, poignées, petit au bout, chelem.
+- **Thème clair, sombre, ou comme l'appareil** : touche la lune sur l'accueil, ou Apparence dans le menu de l'ordinateur.
 - **Portrait ou paysage**, avec de grandes cartes lisibles.
 - **Cartes jouables** en clair, les autres grisées : pas d'erreur possible.
 - **Camps visibles** : rouge pour l'attaque, bleu pour la défense. **Dernier pli** et points des deux camps toujours sous la main.
