@@ -60,7 +60,7 @@ Petit au Bout sert à **jouer au tarot** en ligne avec tes proches, ou seul cont
 <tr>
 <td width="33%"><img src="docs/images/classement.webp" alt="Classement"><br><b>Le classement</b> : rang, ratio et victoires de toute la famille.</td>
 <td width="33%"><img src="docs/images/profil.webp" alt="Profil d'un ami"><br><b>Le profil d'un ami</b> : ses chiffres face aux tiens.</td>
-<td width="33%"></td>
+<td width="33%"><img src="docs/images/tomate.webp" alt="Une tomate lancée à table"><br><b>La boutique</b> : une tomate, un klaxon ou une tirade en pleine partie.</td>
 </tr>
 <tr>
 <td width="33%"><img src="docs/images/scores.webp" alt="Feuille de marque"><br><b>La feuille de marque</b> : chaque donne et le total.</td>
@@ -149,7 +149,7 @@ Petit au Bout sert à **jouer au tarot** en ligne avec tes proches, ou seul cont
 | **Dos de cartes et tapis** | Quand tu donnes, toute la table joue avec les tiens |
 | **Titres** | Sous ton prénom |
 | **Trophées** | Treize exploits, du premier Petit au bout au grand chelem |
-| **Pièces** | Elles suivent tes points et font le classement de la table |
+| **Pièces** | Elles se gagnent en jouant et se dépensent à la boutique |
 
 **Ce que rapporte une donne**
 
@@ -161,6 +161,21 @@ Petit au Bout sert à **jouer au tarot** en ligne avec tes proches, ou seul cont
 | Petit au bout | + 15 | + 6 |
 | Chelem | + 80 | + 32 |
 | Chaque proche à la table | + 5 | |
+
+**Boutique**
+
+Soixante-deux bêtises à envoyer pendant la partie, payées avec les pièces gagnées en jouant. Tout s'essaie gratuitement dans la boutique.
+
+| | |
+|---|---|
+| 🍅 **Lancer** | Tomate, œuf, tarte à la crème, seau d'eau, vieille chaussette, rose, bisou… sur le joueur de ton choix |
+| 🎉 **Effets** | Confettis, pluie de billets, fantôme, feu d'artifice |
+| 📯 **Bruits** | Corne de bateau, klaxon, trombone triste, coq, chasse d'eau, prout… |
+| 🎭 **Tirades** | Cyrano, Le Cid, Molière, Danton, et quelques annonces de gare |
+| 🎙️ **Ta voix** | Un message de cinq secondes pour toute la table |
+
+- On gagne des pièces à chaque donne, à chaque niveau et à chaque trophée. **Perdre n'en enlève jamais.**
+- Trois envois au plus en douze secondes. Le bouton **?** de la table permet de ne plus voir ni entendre les bêtises.
 
 **Classement et statistiques**
 
@@ -218,7 +233,7 @@ Les calculs sont vérifiés avec les exemples chiffrés du règlement et sur plu
 
 - **Aucune inscription, aucune publicité, aucune mesure d'audience.** Un prénom ou un surnom suffit, la photo est facultative.
 - **Sur le serveur** : prénoms, images de profil, scores, progression et chat des tables. Une table abandonnée est effacée au bout d'un peu plus d'un an.
-- **Selfies** : transmis à la table, jamais enregistrés sur le serveur.
+- **Selfies et messages vocaux** : transmis à la table, jamais enregistrés. Le micro ne sert qu'à ça, et seulement quand tu le demandes.
 - **Sur ton appareil** : les parties comptées et la photo d'origine. Sur Android, la sauvegarde du système peut en garder une copie dans ton compte Google, selon tes réglages.
 - **Le code d'une table est sa clé** : toute personne qui l'a peut entrer. Partage-le seulement avec tes proches.
 - **Ton code de profil** ouvre ton profil. Garde-le pour toi.

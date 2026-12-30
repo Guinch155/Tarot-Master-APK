@@ -113,5 +113,7 @@ The **licensor** is the individual or entity offering these terms, and the **sof
 ## Cartes et sons
 
 - **Cartes** : tarot nouveau édité par B.-P. Grimaud en 1898, œuvre du domaine public. Numérisation : source gallica.bnf.fr / Bibliothèque nationale de France. Les images ont été restaurées et les repères des coins ajoutés pour l'appli.
+- **Bruits de la boutique** : enregistrements du domaine public (CC0) publiés sur Freesound et réunis dans ESC-50 par K. J. Piczak. Auteurs : Erik Pritzens, HunteR4708, JarredGibb, LanDub, Oneirophile, SoundCollectah, UnderlinedDesigns, chrscrwfrd18, dianadesim, felix.blume, gevaroy, guitarguy1985, pepv, signorvaso, smartxxd, snowflakes, soundmary, tompallant, winsx87. Les autres bruits ont été fabriqués pour le jeu.
+- **Voix des tirades** : voix de synthèse Piper. Voix d'homme « upmc, Pierre », d'après les données MaryTTS UPMC, CC BY-SA 4.0 ; ces extraits sont disponibles sous la même licence. Voix de femme « siwis », d'après SIWIS French Speech Synthesis Database, CC BY 4.0. Extraits raccourcis et retouchés. Les textes cités sont du domaine public.
 - **Sons des cartes** : « Casino Audio » de Kenney (kenney.nl), domaine public (CC0).
 - **QR code** : « qrcode-generator » de Kazuhiko Arase, licence MIT.

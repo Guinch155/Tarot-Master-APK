@@ -1,9 +1,9 @@
 {
-  "code": 49,
-  "nom": "6.6",
-  "notes": "Profil complet de vos amis, classement et rangs : Valet, Cavalier, Dame, Roi, Le 21. Ratio victoires / défaites. La collection montre où sont vos nouveautés.",
-  "notesEn": "Full friend profiles, ranking and ranks: Jack, Knight, Queen, King, The 21. Win/loss ratio. The collection shows where your new items are.",
-  "fichier": "Petit-au-Bout-6.6.apk",
-  "taille": 8345823,
-  "sha256": "5389b796d732ec84cb7ae5521b2a0f6f9d8a3f71bd79b99f7e383cec9e4aefaa"
+  "code": 50,
+  "nom": "6.7",
+  "notes": "La boutique : 62 bêtises à envoyer pendant la partie avec vos pièces. Tomates, klaxons, corne de bateau, tirades célèbres et votre propre voix. Perdre n’enlève plus de pièces.",
+  "notesEn": "The shop: 62 pranks to send during a game with your coins. Tomatoes, horns, ship horn, famous French lines and your own voice. Losing no longer costs coins.",
+  "fichier": "Petit-au-Bout-6.7.apk",
+  "taille": 9234177,
+  "sha256": "3714b37b1d8cabe675240916594afb616251a05372d99b74e5c62ff57b9428a5"
 }

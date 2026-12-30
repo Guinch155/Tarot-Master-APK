@@ -1,5 +1,13 @@
 # Nouveautés
 
+## V6.7 · 31/12/2026
+
+- **La boutique** : 62 bêtises à envoyer pendant la partie. Tomates et tartes sur un joueur, confettis, corne de bateau, klaxon, trombone triste, animaux, tirades de Cyrano ou de Molière, et votre propre voix.
+- Les pièces servent enfin à quelque chose : on en gagne à chaque donne, à chaque niveau et à chaque trophée. **Perdre n'en enlève plus.**
+- Tout s'essaie gratuitement dans la boutique, depuis l'accueil ou la collection.
+- Pas envie ? Le bouton « ? » de la table permet de cacher les bêtises.
+- Le classement de la salle d'attente suit maintenant les rangs, et plus les pièces.
+
 ## V6.6 · 30/12/2026
 
 - **Profil complet de vos amis** : touchez un ami, un joueur de la salle d'attente ou du classement. Niveau, rang, trophées, et ses statistiques face aux vôtres.
