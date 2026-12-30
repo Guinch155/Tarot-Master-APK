@@ -121,6 +121,7 @@ Petit au Bout sert à **jouer au tarot** en ligne avec tes proches, ou seul cont
 ### 💻 Sur ordinateur
 
 - **Un écran fait pour ça** : le menu, la table et les cartes suivent la taille de la fenêtre, et l'essentiel tient sans défiler.
+- **Un clic, une carte** : la carte visée se soulève, un clic la joue. Au doigt, on touche deux fois ou on la glisse.
 - **Chat, règles et émojis à côté de la table** : ils ne cachent ni les cartes, ni le temps restant. Un clic suffit pour passer de l'un à l'autre.
 - **Ton profil en un scan** : l'ordinateur affiche un QR code, ton téléphone le scanne, et tu retrouves ton prénom, ta photo, tes tables et ton niveau.
 
@@ -144,6 +145,17 @@ Petit au Bout sert à **jouer au tarot** en ligne avec tes proches, ou seul cont
 | **Titres** | Sous ton prénom |
 | **Trophées** | Treize exploits, du premier Petit au bout au grand chelem |
 | **Pièces** | Elles suivent tes points et font le classement de la table |
+
+**Ce que rapporte une donne**
+
+| | En ligne, à plusieurs | Seul contre des robots |
+|---|---|---|
+| Donne jouée, gagnée ou perdue | 20 XP | 8 XP |
+| Victoire | + 15 | + 6 |
+| Contrat réussi par le preneur : petite, garde, garde sans, garde contre | + 10, 20, 35 ou 60 | + 4, 8, 14 ou 24 |
+| Petit au bout | + 15 | + 6 |
+| Chelem | + 80 | + 32 |
+| Chaque proche à la table | + 5 | |
 
 - L'expérience **ne baisse jamais**, même quand tu perds. Il faut environ un an de jeu régulier pour arriver au bout.
 - Les pièces sont **virtuelles** : elles ne s'achètent pas, ne se vendent pas et n'ouvrent droit à rien.

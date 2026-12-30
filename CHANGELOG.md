@@ -1,5 +1,14 @@
 # Nouveautés
 
+## V6.5.2 · 30/12/2026
+
+- Fin de donne : les coins dorés du cadre ne passent plus sur les scores ni sur « Retour au salon », surtout visibles avec Firefox sur ordinateur.
+- Cadres dorés redessinés en haute définition, avec des angles nets.
+- **À la souris, un seul clic joue la carte.** Celle que vous visez se soulève et s'éclaire. Au doigt, il faut toujours deux touchers, pour éviter les erreurs.
+- Sur ordinateur, plus de traits fins en travers des cartes avec Firefox.
+- L'annonce « Petit au bout ! » s'affiche en bas de la table, à la place de la main : elle ne croise plus aucun joueur.
+- Après une donne, on lit directement l'expérience qui manque avant le niveau suivant.
+
 ## V6.5.1 · 30/12/2026
 
 - Les codes de profil et de table se tapent de nouveau normalement sur Android : les lettres ne se mélangent plus.

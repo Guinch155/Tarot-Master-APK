@@ -1,9 +1,9 @@
 {
-  "code": 47,
-  "nom": "6.5.1",
-  "notes": "Les codes se tapent de nouveau normalement. Sur ordinateur, les menus tiennent sans défiler et on passe du chat aux règles en un clic. Plus de robot à votre place quand vous lisez les règles.",
-  "notesEn": "Codes can be typed normally again. On a computer, menus fit without scrolling and one click switches from chat to rules. No more robot taking your place while you read the rules.",
-  "fichier": "Petit-au-Bout-6.5.1.apk",
-  "taille": 8296610,
-  "sha256": "1957d6e3c24ebaf28a49c2654a3e406ca4bd0b3af94c1598406f475e0e50ff14"
+  "code": 48,
+  "nom": "6.5.2",
+  "notes": "Cadres dorés nets, qui ne cachent plus les scores. Petit au bout s’affiche sans masquer personne. À la souris, un clic joue la carte.",
+  "notesEn": "Crisp gold frames that no longer cover the scores. The Petit announcement hides nobody. With a mouse, one click plays a card.",
+  "fichier": "Petit-au-Bout-6.5.2.apk",
+  "taille": 8337570,
+  "sha256": "84cec157814f611d4cf831bbefa99f1e7591e9267809ddc703d819d9bda98c23"
 }
