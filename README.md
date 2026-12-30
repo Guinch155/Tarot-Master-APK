@@ -4,15 +4,17 @@
 
 # Petit au Bout
 
-**Joue au tarot, ou compte les points d'une vraie partie.**
-À 3, 4 ou 5 joueurs, sur Android.
+**Le tarot en famille, chacun sur son téléphone.**
+À 3, 4 ou 5 joueurs · Android · iPhone · PC
 
 [![Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FGuinch155%2FTarot-Master-APK%2Fmain%2Fversion.json&query=%24.nom&label=version&color=c4261d)](CHANGELOG.md)
 [![Licence](https://img.shields.io/badge/licence-gratuit%20%C2%B7%20non%20commercial-2ea44f)](LICENSE.md)
-![Plateforme](https://img.shields.io/badge/plateforme-Android%207%2B-555)
-![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-555)
+![Plateformes](https://img.shields.io/badge/plateformes-Android%20%C2%B7%20iPhone%20%C2%B7%20PC-555)
+![Langues](https://img.shields.io/badge/langues-fran%C3%A7ais%20%C2%B7%20anglais-555)
 
-### [⬇️ Télécharger l'APK](https://github.com/Guinch155/Tarot-Master-APK/raw/main/Petit-au-Bout.apk)
+### [▶️ Jouer tout de suite dans le navigateur](https://petit-au-bout.guinch-stream.workers.dev)
+
+### [⬇️ Télécharger l'appli Android](https://github.com/Guinch155/Tarot-Master-APK/raw/main/Petit-au-Bout.apk)
 
 <img src="docs/images/intro.webp" alt="Animation d'ouverture : les cartes s'ouvrent en roue, puis le Petit claque sur le tapis" width="270">
 
@@ -22,16 +24,16 @@
 
 ---
 
-Deux usages, au choix dès l'accueil. **Jouer au tarot** en famille, chacun sur son téléphone, ou contre les robots : la feuille de scores se remplit toute seule. **Compter les points** d'une partie avec de vraies cartes : tu indiques le preneur, le contrat, les bouts et les points, l'appli calcule le reste. Les calculs suivent le **règlement de la Fédération Française de Tarot**. Pas de compte, pas de publicité. Tes parties comptées restent sur ton téléphone ; une table en famille passe par un serveur, qui garde les prénoms, les images de profil, les scores et le chat de la table.
+Petit au Bout sert à **jouer au tarot** en ligne avec tes proches, ou seul contre des robots, et à **compter les points** d'une partie avec de vraies cartes. On crée une table, on envoie un lien, et tout le monde est assis en une minute : pas d'inscription, pas de mot de passe, pas de publicité. Les calculs suivent le **règlement de la Fédération Française de Tarot**. Chaque donne jouée en ligne rapporte de l'expérience et débloque des cadres, des emblèmes et des tapis. Rien ne s'achète.
 
 ## Sommaire
 
 - [Aperçu](#apercu)
-- [Installer](#installer)
-- [Ce que fait Petit au Bout](#fonctions)
+- [Jouer ou installer](#installer)
+- [Ce que fait Petit au Bout, en détail](#fonctions)
 - [Comment les points sont calculés](#calculs)
 - [Limites à connaître](#limites)
-- [Confidentialité](#confidentialite)
+- [Confidentialité et sécurité](#confidentialite)
 - [Questions fréquentes](#faq)
 - [Licence](#licence)
 
@@ -41,52 +43,102 @@ Deux usages, au choix dès l'accueil. **Jouer au tarot** en famille, chacun sur 
 
 <table>
 <tr>
-<td width="33%"><img src="docs/images/jeu.webp" alt="La table de jeu"><br><b>Jouer</b> : ta main, le pli et tes adversaires, avec les vraies cartes du tarot : le jeu Grimaud de 1898, restauré.</td>
-<td width="33%"><img src="docs/images/chien.webp" alt="Le chien"><br><b>Le chien</b> : retourné sur le tapis avant l'écart.</td>
+<td width="33%"><img src="docs/images/accueil.webp" alt="Accueil"><br><b>L'accueil</b> : ton joueur, ta table et tes amis en ligne.</td>
+<td width="33%"><img src="docs/images/salon.webp" alt="Salle d'attente"><br><b>La salle d'attente</b> : qui est là, et le classement de la table.</td>
+<td width="33%"><img src="docs/images/presentation.webp" alt="Présentation des joueurs"><br><b>La présentation</b> : cadre, emblème, titre et niveau de chacun.</td>
+</tr>
+<tr>
+<td width="33%"><img src="docs/images/chien.webp" alt="Le chien"><br><b>Le chien</b> : visible jusqu'à la première carte jouée.</td>
+<td width="33%"><img src="docs/images/jeu.webp" alt="La table de jeu"><br><b>La table</b> : les vraies cartes du jeu Grimaud de 1898, restaurées.</td>
 <td width="33%"><img src="docs/images/petit-au-bout.webp" alt="Le petit au bout"><br><b>Le petit au bout</b> : gros plan et éclats dorés.</td>
 </tr>
 <tr>
-<td width="33%"><img src="docs/images/scores.webp" alt="Feuille de marque"><br><b>Feuille de marque</b> : le détail de chaque donne, et le total en grand en bas.</td>
-<td width="33%"><img src="docs/images/donne.webp" alt="Saisie d'une donne"><br><b>Compter les points</b> : une question par écran, puis un récapitulatif avant d'enregistrer.</td>
+<td width="33%"><img src="docs/images/niveau.webp" alt="Nouveau prestige"><br><b>La récompense</b> : niveaux, prestiges et objets en grand.</td>
+<td width="33%"><img src="docs/images/collection.webp" alt="Collection"><br><b>La collection</b> : tout ce qui se débloque en jouant.</td>
+<td width="33%"><img src="docs/images/trophees.webp" alt="Trophées"><br><b>Les trophées</b> : treize exploits à réussir.</td>
+</tr>
+<tr>
+<td width="33%"><img src="docs/images/scores.webp" alt="Feuille de marque"><br><b>La feuille de marque</b> : chaque donne et le total.</td>
+<td width="33%"><img src="docs/images/donne.webp" alt="Saisie d'une donne"><br><b>Compter les points</b> : une question par écran.</td>
 <td width="33%"><img src="docs/images/calcul.webp" alt="Détail du calcul"><br><b>Voir le calcul</b> : chaque score expliqué ligne par ligne.</td>
 </tr>
 </table>
 
-<p align="center"><img src="docs/images/paysage.webp" alt="La table en paysage" width="640"></p>
+<p align="center"><img src="docs/images/paysage.webp" alt="La table, téléphone couché" width="720"></p>
 
-<sub>Joueurs et scores inventés.</sub>
+<sub>Joueurs, niveaux et scores inventés.</sub>
 
 <a id="installer"></a>
 
-## ⬇️ Installer
+## ⬇️ Jouer ou installer
 
-1. Télécharge **[Petit-au-Bout.apk](https://github.com/Guinch155/Tarot-Master-APK/raw/main/Petit-au-Bout.apk)** sur ton téléphone (Android 7 ou plus récent).
-2. Ouvre le fichier et autorise l'installation (« sources inconnues »). Play Protect peut afficher un avertissement, car l'appli ne vient pas du Play Store.
+**Adresse du jeu : [petit-au-bout.guinch-stream.workers.dev](https://petit-au-bout.guinch-stream.workers.dev)**
 
-**Mettre à jour** : l'appli te propose elle-même les nouvelles versions. Touche **Mettre à jour**, puis confirme. Tu peux aussi installer le nouvel APK **par-dessus** l'ancien : tes parties sont conservées. **Ne désinstalle pas** l'appli avant, ça efface tout.
+| Ton appareil | Quoi faire | À savoir |
+|---|---|---|
+| 🤖 **Android** | Télécharge **[Petit-au-Bout.apk](https://github.com/Guinch155/Tarot-Master-APK/raw/main/Petit-au-Bout.apk)**, ouvre-le et autorise l'installation | Android 7 ou plus récent. Play Protect peut avertir, car l'appli ne vient pas du Play Store |
+| 🍎 **iPhone, iPad** | Ouvre **[le jeu](https://petit-au-bout.guinch-stream.workers.dev)** dans Safari, puis Partager → **Sur l'écran d'accueil** | Il s'ouvre ensuite comme une appli |
+| 💻 **Windows, Mac, Linux** | Ouvre **[le jeu](https://petit-au-bout.guinch-stream.workers.dev)** dans ton navigateur | Chrome et Edge peuvent aussi l'installer comme une application |
+
+**Mettre à jour** : le jeu te propose lui-même les nouvelles versions, touche **Mettre à jour**. Sur Android, **ne désinstalle pas** l'appli avant : ça efface les parties gardées sur le téléphone.
 
 <a id="fonctions"></a>
 
-## ✨ Ce que fait Petit au Bout
+## ✨ Ce que fait Petit au Bout, en détail
+
+### En bref
 
 | | |
 |---|---|
-| 🃏 **Jouer** | Contre 2, 3 ou 4 robots : enchères, chien, écart, roi appelé, poignées, chelem |
-| 🧮 **Compter** | Contrats, bouts, petit au bout, poignées, chelem, et misères en option |
-| 🔎 **Comprendre** | Détail de chaque score, et aide « ? » à chaque étape |
-| 📖 **Apprendre** | Règles complètes, adaptées au nombre de joueurs, accessibles pendant le comptage |
-| ✏️ **Corriger** | Chaque donne se modifie ou se supprime, et les totaux suivent |
-| 📤 **Partager** | Classement envoyé par message |
+| 👨‍👩‍👧 **Jouer ensemble** | Une table en ligne à 3, 4 ou 5, avec un lien ou un code |
+| 🤖 **S'entraîner** | Contre des robots, même sans connexion |
+| 🧮 **Compter** | Les points d'une partie avec de vraies cartes |
+| 🏅 **Progresser** | Niveaux, prestiges, trophées et collection |
+| 💬 **Discuter** | Chat, émoticônes et selfies à table |
+| 📖 **Apprendre** | Règles complètes et aide « ? » à chaque étape |
 
+### 👨‍👩‍👧 La table en ligne
+
+- **Inviter** : un lien par message. On le touche, on écrit son prénom, on est à table.
+- **Mes amis** : l'accueil montre qui est en ligne, à table ou en train de jouer. On rejoint un ami, ou on l'appelle à jouer.
+- **La table reste ouverte** : on y revient quand on veut, avec les mêmes personnes et les mêmes scores.
+- **Places libres** : des robots complètent la table, et remplacent celui qui s'absente ou perd le réseau. Il reprend sa place en revenant.
+- **Temps limité** à chaque tour, pour que la partie avance.
+- **Un admin** par table : il peut nommer quelqu'un d'autre, retirer une personne, renommer ou supprimer la table.
+- **Se promener** dans tout le jeu depuis la salle d'attente : la partie rappelle tout le monde quand elle commence.
+
+### 🃏 Le jeu
+
+- **Tout le tarot** : enchères, chien, écart, roi appelé à 5, poignées, petit au bout, chelem.
+- **Portrait ou paysage**, avec de grandes cartes lisibles.
+- **Cartes jouables** en clair, les autres grisées : pas d'erreur possible.
+- **Camps visibles** : rouge pour l'attaque, bleu pour la défense. **Dernier pli** et points des deux camps toujours sous la main.
 - **Robots honnêtes** : ils ne voient que leur main et les cartes déjà jouées.
-- **Donne interrompue** : tu la reprends là où tu l'avais laissée.
-- **Points de l'attaque ou de la défense** : compte le tas le plus petit, l'appli déduit l'autre.
-- **Demi-points** acceptés à 3 et 5 joueurs. Ils reviennent au camp gagnant.
-- **Donneur** suivi automatiquement, même quand tout le monde passe.
-- **Écran allumé** pendant la partie.
-- **Plusieurs parties** gardées et reprises quand tu veux. Un appui long sur l'accueil permet d'en supprimer plusieurs.
+- **Donne interrompue** contre les robots : tu la reprends là où tu l'avais laissée.
 
-<p align="center"><img src="docs/images/accueil.webp" alt="Accueil" width="240"> <img src="docs/images/regles.webp" alt="Règles du tarot" width="240"></p>
+### 🏅 Progresser
+
+| | |
+|---|---|
+| **Niveaux** | 1 à 50, puis 10 prestiges de 50 niveaux, puis Maître du prestige jusqu'au niveau 1000 |
+| **Cadres** | Des camouflages autour de ton portrait |
+| **Emblèmes** | Un insigne sur ton portrait |
+| **Dos de cartes et tapis** | Quand tu donnes, toute la table joue avec les tiens |
+| **Titres** | Sous ton prénom |
+| **Trophées** | Treize exploits, du premier Petit au bout au grand chelem |
+| **Pièces** | Elles suivent tes points et font le classement de la table |
+
+- L'expérience **ne baisse jamais**, même quand tu perds. Il faut environ un an de jeu régulier pour arriver au bout.
+- Les pièces sont **virtuelles** : elles ne s'achètent pas, ne se vendent pas et n'ouvrent droit à rien.
+- Chaque catégorie cache **un objet secret**. À toi de le trouver.
+
+### 🧮 Compter une vraie partie
+
+- Tu indiques le preneur, le contrat, les bouts et les points, le jeu calcule le reste.
+- **Points de l'attaque ou de la défense** : compte le tas le plus petit, le jeu déduit l'autre.
+- **Demi-points** acceptés à 3 et 5 joueurs. Ils reviennent au camp gagnant.
+- **Misères** en option, **donneur** suivi automatiquement.
+- Chaque donne se **modifie** ou se **supprime**, et les totaux suivent. Le classement s'envoie par message.
 
 <a id="calculs"></a>
 
@@ -112,16 +164,21 @@ Les calculs sont vérifiés avec les exemples chiffrés du règlement et sur plu
 ## ⚠️ Limites à connaître
 
 - Pas de jeu à 6 joueurs ou plus, ni de joueur « mort ».
-- Les parties ne passent pas d'un téléphone à l'autre dans l'appli.
+- Jouer en ligne demande une connexion. Le comptage et les robots marchent sans.
+- « Appeler à jouer » ne marche que si le jeu est ouvert chez l'autre : il n'y a pas encore de notification.
+- Ton profil passe d'un téléphone à l'autre avec son code. Les parties comptées à la main restent sur l'appareil.
 
 <a id="confidentialite"></a>
 
-## 🔒 Confidentialité
+## 🔒 Confidentialité et sécurité
 
-- Tes parties sont enregistrées **sur ton téléphone**. Selon tes réglages, la sauvegarde d'Android peut en garder une copie dans ton compte Google.
-- Aucun compte, aucune publicité, aucune mesure d'audience.
-- **Internet** sert aux mises à jour sur GitHub et aux tables en famille. Sans connexion, le comptage et les parties contre les robots marchent normalement.
-- L'appli refuse une mise à jour abîmée, et Android refuse celle qui n'a pas la même signature.
+- **Aucune inscription, aucune publicité, aucune mesure d'audience.** Un prénom ou un surnom suffit, la photo est facultative.
+- **Sur le serveur** : prénoms, images de profil, scores, progression et chat des tables. Une table abandonnée est effacée au bout d'un peu plus d'un an.
+- **Selfies** : transmis à la table, jamais enregistrés sur le serveur.
+- **Sur ton appareil** : les parties comptées et la photo d'origine. Sur Android, la sauvegarde du système peut en garder une copie dans ton compte Google, selon tes réglages.
+- **Le code d'une table est sa clé** : toute personne qui l'a peut entrer. Partage-le seulement avec tes proches.
+- **Ton code de profil** ouvre ton profil. Garde-le pour toi.
+- L'appli Android refuse une mise à jour abîmée, et Android refuse celle qui n'a pas la même signature.
 
 <a id="faq"></a>
 
@@ -129,7 +186,13 @@ Les calculs sont vérifiés avec les exemples chiffrés du règlement et sur plu
 
 **Pourquoi « Petit au Bout » ?** C'est la prime la plus savoureuse du tarot : gagner le dernier pli où tombe le Petit, le 1 d'atout.
 
-**Je me suis trompé dans une donne.** Touche-la sur la feuille de marque, puis **Modifier**.
+**On peut mélanger Android, iPhone et PC ?** Oui, à la même table.
+
+**Je change de téléphone.** Touche ton nom, puis **Voir mon code**. Sur le nouveau, touche **J'ai déjà un profil** et tape-le.
+
+**Quelqu'un quitte en pleine partie.** Un robot joue à sa place jusqu'à son retour.
+
+**Je me suis trompé dans une donne comptée.** Touche-la sur la feuille de marque, puis **Modifier**.
 
 **On compte les misères chez nous.** Active l'option en créant la partie : 10 points reçus de chaque adversaire.
 

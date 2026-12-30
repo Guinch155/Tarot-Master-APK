@@ -1,9 +1,9 @@
 {
-  "code": 44,
-  "nom": "6.4",
-  "notes": "Mes amis : voyez qui est en ligne depuis l’accueil, rejoignez-les ou appelez-les à jouer.",
-  "notesEn": "My friends: see who’s online from the home screen, join them or call them to play.",
-  "fichier": "Petit-au-Bout-6.4.apk",
+  "code": 45,
+  "nom": "6.4.1",
+  "notes": "Le compte à rebours ne couvre plus la consigne, et les emblèmes restent à leur place.",
+  "notesEn": "The countdown no longer covers the hint, and emblems stay in place.",
+  "fichier": "Petit-au-Bout-6.4.1.apk",
   "taille": 7800815,
-  "sha256": "4da652dc78485693402c49dd99fb238ace268555906b3430415a09665eb7f917"
+  "sha256": "c0d96969e445dfed16c64c29c2f89dd5de8efcfb5150064938e78e945ec44fbf"
 }

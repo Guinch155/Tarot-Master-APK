@@ -1,5 +1,11 @@
 # Nouveautés
 
+## V6.4.1 · 30/12/2026
+
+- Le compte à rebours ne couvre plus la consigne « À vous ».
+- Les emblèmes ne débordent plus sur le bouton « Commencer la partie ».
+- Présentation du jeu refaite, avec son adresse et de nouvelles images.
+
 ## V6.4 · 30/12/2026
 
 - **Mes amis** : l'accueil montre les gens de vos tables, avec une pastille verte quand ils sont en ligne, à table ou en train de jouer. On les touche pour les rejoindre, les appeler à jouer ou leur envoyer le lien.
